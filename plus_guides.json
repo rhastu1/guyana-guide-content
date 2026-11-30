@@ -58,9 +58,18 @@
       }
     ],
     "sources": [
-      { "title": "Ministry of Foreign Affairs: Re-migrant Scheme FAQs", "url": "https://minfor.gov.gy/sites/default/files/2025-03/FAQs%20on%20the%20Re-migrant%20Scheme.pdf" },
-      { "title": "Guyana Revenue Authority: re-migrant concessions", "url": "https://www.gra.gov.gy/?p=7007" },
-      { "title": "CH&PA: Re-migrant housing application", "url": "https://chpa.gov.gy/remigrant-application/" }
+      {
+        "title": "Ministry of Foreign Affairs: Re-migrant Scheme FAQs",
+        "url": "https://minfor.gov.gy/sites/default/files/2025-03/FAQs%20on%20the%20Re-migrant%20Scheme.pdf"
+      },
+      {
+        "title": "Guyana Revenue Authority: re-migrant concessions",
+        "url": "https://www.gra.gov.gy/?p=7007"
+      },
+      {
+        "title": "CH&PA: Re-migrant housing application",
+        "url": "https://chpa.gov.gy/remigrant-application/"
+      }
     ]
   },
   {
@@ -68,64 +77,67 @@
     "category": "In-depth",
     "icon": "certificate",
     "plus": true,
-    "title": "Property and inheritance from abroad",
-    "summary": "Protect land you own in Guyana, give a power of attorney safely, and understand probate and letters of administration when a relative dies.",
+    "title": "Protecting property in Guyana from abroad",
+    "summary": "Keep an eye on land you own, give a power of attorney safely, and understand the basic terms if a relative leaves property in Guyana.",
     "lastChecked": "30 Nov 2026",
     "sections": [
       {
-        "heading": "Protect land you own from overseas",
+        "heading": "Keep an eye on land you own",
         "bullets": [
-          "Before a transport (land title) is transferred to a buyer, the sale must be advertised in the Official Gazette. This lets people object.",
-          "The Gazette is published online, so you can check regularly whether anyone is trying to transfer your property.",
+          "Before a transport (land title) can be transferred to a new owner, the sale must be advertised in the Official Gazette, which gives people a chance to object.",
+          "The Official Gazette is published online, so you can check it from anywhere for your name or property.",
           "Keep copies of your transport or title, tax receipts and survey plans somewhere safe outside Guyana."
         ]
       },
       {
         "heading": "Giving a power of attorney (POA) safely",
-        "body": "A power of attorney lets someone in Guyana act for you, for example to sell, transfer or manage property. The law was tightened to fight fraud.",
+        "body": "A power of attorney lets someone in Guyana act for you, for example to manage or sell property. The rules were tightened to fight fraud.",
         "bullets": [
-          "You (the donor) and the person you appoint (the donee) must each appear in person before a notary or magistrate. If you are abroad, you sign before a notary in the country where you live.",
-          "Certified copies of both people's photo ID must be attached, plus a separate witness statement when you sign outside Guyana.",
+          "Both you and the person you appoint must sign in person before a notary or magistrate. If you're abroad, you sign before a notary in the country where you live.",
+          "Certified copies of both people's photo ID are attached, plus a witness statement when you sign outside Guyana.",
           "Guyana's embassies and consulates can notarise powers of attorney.",
-          "Using a power of attorney dishonestly is a serious crime, with heavy fines and prison time.",
-          "Give a POA only to someone you fully trust, and limit it to the specific property and task where you can."
+          "Only give a POA to someone you fully trust, and keep it limited to the specific property and task."
         ]
       },
       {
-        "heading": "Selling, transferring or gifting property",
-        "body": "Before ownership can change hands by sale, transfer, lease or gift, the Guyana Revenue Authority must issue a Certificate of Compliance.",
+        "heading": "Selling or transferring property",
+        "body": "Before property can change hands by sale, transfer, lease or gift, the Guyana Revenue Authority must issue a Certificate of Compliance. GRA's page (linked below) lists the documents it needs."
+      },
+      {
+        "heading": "If a relative leaves property: the basic terms",
         "bullets": [
-          "Completed application form",
-          "The transport, title or lease",
-          "For a sale: the agreement of sale with the full price and receipt",
-          "For a gift: an affidavit from the donor and donee",
-          "Receipts for agent, commission or legal fees, and evidence of improvements",
-          "National ID or passport, and a TIN for both parties",
-          "The power of attorney, if someone is acting for you",
-          "A certificate for a sale or transfer expires on April 30 after it is issued."
+          "Probate: if there's a will, the executor named in it applies to the High Court for permission to handle the estate.",
+          "Letters of administration: if there's no will, a family member or beneficiary applies to the High Court instead.",
+          "Until one of these is granted, the property can't be transferred to the heirs.",
+          "The government offers an estate administration service that can help families through the process."
         ]
       },
       {
-        "heading": "When a relative dies: probate or letters of administration",
-        "bullets": [
-          "If there is a will, the executor named in it applies to the High Court for a grant of probate.",
-          "If there is no will, a relative or beneficiary applies to the High Court for letters of administration.",
-          "Generally, the estate is first declared to the GRA, and then the application is made to the High Court.",
-          "Only after the grant can the property be transferred to the heirs.",
-          "The government offers estate administration services at an affordable cost, covering the steps from declaring the estate to transferring the property."
-        ]
-      },
-      {
-        "heading": "Get proper legal help",
-        "body": "Property and estate matters are legal processes. This guide explains the steps so you know what to ask; it is not legal advice. Use a licensed attorney-at-law in Guyana, check their credentials, and never send original documents or money to someone you haven't verified."
+        "heading": "Before you act",
+        "body": "This guide explains the basics so you know what to look for and what to ask. It isn't legal advice, and every situation is different. Check the official sources below, and get qualified help before you sign anything or hand over documents or money."
       }
     ],
     "sources": [
-      { "title": "GRA: Certificate of Compliance for land and property", "url": "https://gra.gov.gy/?p=4028" },
-      { "title": "Laws of Guyana: Powers of Attorney Act (Cap. 5:08)", "url": "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785167153.pdf" },
-      { "title": "Embassy of Guyana: notarial services", "url": "https://guyanaembassydc.org/?p=7011" },
-      { "title": "Official Gazette of Guyana", "url": "https://officialgazette.gov.gy/" },
-      { "title": "DPI: government estate administration services", "url": "https://dpi.gov.gy/no-will-no-worries-govt-providing-estate-administration-services-at-affordable-cost" }
+      {
+        "title": "GRA: Certificate of Compliance for land and property",
+        "url": "https://gra.gov.gy/?p=4028"
+      },
+      {
+        "title": "Laws of Guyana: Powers of Attorney Act (Cap. 5:08)",
+        "url": "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785167153.pdf"
+      },
+      {
+        "title": "Embassy of Guyana: notarial services",
+        "url": "https://guyanaembassydc.org/?p=7011"
+      },
+      {
+        "title": "Official Gazette of Guyana",
+        "url": "https://officialgazette.gov.gy/"
+      },
+      {
+        "title": "DPI: government estate administration services",
+        "url": "https://dpi.gov.gy/no-will-no-worries-govt-providing-estate-administration-services-at-affordable-cost"
+      }
     ]
   },
   {
@@ -178,10 +190,22 @@
       }
     ],
     "sources": [
-      { "title": "Deeds and Commercial Registries Authority", "url": "https://dcra.gov.gy/" },
-      { "title": "GRA: Individual and business TIN (2024)", "url": "https://gra.gov.gy/storage/2024/10/Individual-Business-TIN_Revised-2024.pdf" },
-      { "title": "GRA: TIN for sole traders and partnerships", "url": "https://www.gra.gov.gy/?p=5157" },
-      { "title": "GRA eServices", "url": "https://eservices.gra.gov.gy/" }
+      {
+        "title": "Deeds and Commercial Registries Authority",
+        "url": "https://dcra.gov.gy/"
+      },
+      {
+        "title": "GRA: Individual and business TIN (2024)",
+        "url": "https://gra.gov.gy/storage/2024/10/Individual-Business-TIN_Revised-2024.pdf"
+      },
+      {
+        "title": "GRA: TIN for sole traders and partnerships",
+        "url": "https://www.gra.gov.gy/?p=5157"
+      },
+      {
+        "title": "GRA eServices",
+        "url": "https://eservices.gra.gov.gy/"
+      }
     ]
   }
 ]
