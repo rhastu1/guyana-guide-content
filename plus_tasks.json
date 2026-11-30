@@ -39,7 +39,7 @@
       { "text": "Check the current fee, forms and appointment rules with your embassy or consulate", "when": { "where": ["other"] } },
       { "text": "Start your application and book an appointment on Guyana's online passport system", "when": { "where": ["gy"] } },
       { "text": "Fill in the application form in black ink and BLOCK CAPITALS", "note": "Use day/month/year dates and keep your signature inside its box." },
-      { "text": "Two identical colour photos, 32×26 mm to 45×35 mm", "note": "Plain white background, neutral face, no glasses, no earrings for men." },
+      { "text": "Two identical colour photos, 32×26 mm to 45×35 mm", "note": "Plain white background, neutral face, no sunglasses, no earrings for men." },
       { "text": "Your current passport", "when": { "type": ["blue", "green"] } },
       { "text": "One colour photocopy of your passport's photo page", "when": { "type": ["blue"] } },
       { "text": "One colour photocopy of pages 1–5 of your old passport", "when": { "type": ["green"] } },
