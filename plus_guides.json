@@ -1,0 +1,187 @@
+[
+  {
+    "id": "plus-remigrant",
+    "category": "Plus guides",
+    "icon": "plane",
+    "plus": true,
+    "title": "Moving back to Guyana for good (re-migrant status)",
+    "summary": "Who qualifies as a re-migrant, the documents you need, and how the duty-free concessions on household items and a vehicle work.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Who qualifies",
+        "bullets": [
+          "Guyanese citizens aged 18 or older who have lived legally overseas for at least five consecutive years and are returning to live in Guyana.",
+          "Guyanese graduates who studied at an institution abroad, lived overseas for at least three years, and are returning to live in Guyana.",
+          "Each family member who meets the age and residency rules is treated as a separate re-migrant."
+        ]
+      },
+      {
+        "heading": "What the concessions cover",
+        "body": "Re-migrant status can give you exemptions from duty and VAT on personal and household items and a motor vehicle. The Guyana Revenue Authority (GRA) decides exactly what you get after reviewing your documents and interviewing you. The scheme does not include a house lot; that is a separate re-migrant housing scheme."
+      },
+      {
+        "heading": "Documents to gather",
+        "bullets": [
+          "Proof of Guyanese citizenship",
+          "Your current passport if it is at least five years old, or your previous passport if the current one is newer",
+          "Graduates: confirmation from your school of how long you studied there",
+          "Evidence of how you will earn a living in Guyana",
+          "Your travel records from the Central Immigration and Passport Office",
+          "A statutory declaration sworn before a Justice of the Peace or Commissioner of Oaths in Guyana, with a full list of your items and the vehicle's details",
+          "Two passport-size photographs",
+          "For a vehicle: proof of ownership, or a quotation if you are buying one"
+        ]
+      },
+      {
+        "heading": "How and when to apply",
+        "bullets": [
+          "Apply in person to the Re-migration Officer at the Ministry of Foreign Affairs, Takuba Lodge, 254 South Road & Shiv Chanderpaul Drive, Georgetown.",
+          "Apply within six months of resuming residence, counted from your last date of entry into Guyana.",
+          "Complete applications are processed within about seven working days.",
+          "Get approval before you ship your household items if you can.",
+          "Finalise your item list before you submit: the approval letter cannot be changed later.",
+          "The approval letter is valid for six months. If you don't use it in time, you must reapply."
+        ]
+      },
+      {
+        "heading": "Rules after you return",
+        "bullets": [
+          "You must live in Guyana at least 183 days a year for three consecutive years (vehicle over four years old) or five consecutive years (vehicle under four years old). Otherwise, the exempted taxes become payable.",
+          "During that time you cannot sell, transfer, lease or give away the duty-free vehicle.",
+          "The GRA has warned about people acting as fronts for car dealers under this scheme. Only apply for items that are genuinely for your own use."
+        ]
+      },
+      {
+        "heading": "Contact the Re-migration Unit",
+        "body": "Phone (592) 226-1606-8, extensions 339, 367, 340 or 219. Email remigration@minfor.gov.gy."
+      }
+    ],
+    "sources": [
+      { "title": "Ministry of Foreign Affairs: Re-migrant Scheme FAQs", "url": "https://minfor.gov.gy/sites/default/files/2025-03/FAQs%20on%20the%20Re-migrant%20Scheme.pdf" },
+      { "title": "Guyana Revenue Authority: re-migrant concessions", "url": "https://www.gra.gov.gy/?p=7007" },
+      { "title": "CH&PA: Re-migrant housing application", "url": "https://chpa.gov.gy/remigrant-application/" }
+    ]
+  },
+  {
+    "id": "plus-property",
+    "category": "Plus guides",
+    "icon": "certificate",
+    "plus": true,
+    "title": "Property and inheritance from abroad",
+    "summary": "Protect land you own in Guyana, give a power of attorney safely, and understand probate and letters of administration when a relative dies.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Protect land you own from overseas",
+        "bullets": [
+          "Before a transport (land title) is transferred to a buyer, the sale must be advertised in the Official Gazette. This lets people object.",
+          "The Gazette is published online, so you can check regularly whether anyone is trying to transfer your property.",
+          "Keep copies of your transport or title, tax receipts and survey plans somewhere safe outside Guyana."
+        ]
+      },
+      {
+        "heading": "Giving a power of attorney (POA) safely",
+        "body": "A power of attorney lets someone in Guyana act for you, for example to sell, transfer or manage property. The law was tightened to fight fraud.",
+        "bullets": [
+          "You (the donor) and the person you appoint (the donee) must each appear in person before a notary or magistrate. If you are abroad, you sign before a notary in the country where you live.",
+          "Certified copies of both people's photo ID must be attached, plus a separate witness statement when you sign outside Guyana.",
+          "Guyana's embassies and consulates can notarise powers of attorney.",
+          "Using a power of attorney dishonestly is a serious crime, with heavy fines and prison time.",
+          "Give a POA only to someone you fully trust, and limit it to the specific property and task where you can."
+        ]
+      },
+      {
+        "heading": "Selling, transferring or gifting property",
+        "body": "Before ownership can change hands by sale, transfer, lease or gift, the Guyana Revenue Authority must issue a Certificate of Compliance.",
+        "bullets": [
+          "Completed application form",
+          "The transport, title or lease",
+          "For a sale: the agreement of sale with the full price and receipt",
+          "For a gift: an affidavit from the donor and donee",
+          "Receipts for agent, commission or legal fees, and evidence of improvements",
+          "National ID or passport, and a TIN for both parties",
+          "The power of attorney, if someone is acting for you",
+          "A certificate for a sale or transfer expires on April 30 after it is issued."
+        ]
+      },
+      {
+        "heading": "When a relative dies: probate or letters of administration",
+        "bullets": [
+          "If there is a will, the executor named in it applies to the High Court for a grant of probate.",
+          "If there is no will, a relative or beneficiary applies to the High Court for letters of administration.",
+          "Generally, the estate is first declared to the GRA, and then the application is made to the High Court.",
+          "Only after the grant can the property be transferred to the heirs.",
+          "The government offers estate administration services at an affordable cost, covering the steps from declaring the estate to transferring the property."
+        ]
+      },
+      {
+        "heading": "Get proper legal help",
+        "body": "Property and estate matters are legal processes. This guide explains the steps so you know what to ask; it is not legal advice. Use a licensed attorney-at-law in Guyana, check their credentials, and never send original documents or money to someone you haven't verified."
+      }
+    ],
+    "sources": [
+      { "title": "GRA: Certificate of Compliance for land and property", "url": "https://gra.gov.gy/?p=4028" },
+      { "title": "Laws of Guyana: Powers of Attorney Act (Cap. 5:08)", "url": "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785167153.pdf" },
+      { "title": "Embassy of Guyana: notarial services", "url": "https://guyanaembassydc.org/?p=7011" },
+      { "title": "Official Gazette of Guyana", "url": "https://officialgazette.gov.gy/" },
+      { "title": "DPI: government estate administration services", "url": "https://dpi.gov.gy/no-will-no-worries-govt-providing-estate-administration-services-at-affordable-cost" }
+    ]
+  },
+  {
+    "id": "plus-business",
+    "category": "Plus guides",
+    "icon": "money",
+    "plus": true,
+    "title": "Starting a small business in Guyana",
+    "summary": "Register a business name, get a TIN, and know which registrations apply, whether you run it from abroad or move home.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Choose your structure",
+        "bullets": [
+          "Sole trader or partnership: the simplest and cheapest. You register a business name, but there is no legal separation between you and the business.",
+          "Incorporated company: gives limited liability but costs more to set up and has more yearly filing requirements.",
+          "If you trade under a name that isn't simply your own name, you must register that business name."
+        ]
+      },
+      {
+        "heading": "Step 1: Register the business name (DCRA)",
+        "bullets": [
+          "Business names are registered with the Deeds and Commercial Registries Authority (DCRA).",
+          "Search for and reserve the name first so it doesn't clash with an existing business.",
+          "Fill in the Business Name Registration form and submit it at the Commercial Registry with a copy of your national ID or passport, and pay the fee.",
+          "You must be 18 or older."
+        ]
+      },
+      {
+        "heading": "Step 2: Get a TIN (Guyana Revenue Authority)",
+        "bullets": [
+          "Sole traders can use their individual TIN to register the business. If you don't have one yet, apply with your ID, proof of address and your business registration certificate.",
+          "Companies registered with the Company Registry must register for their own TIN.",
+          "Partnerships generally only need a TIN if they register for VAT.",
+          "Anyone doing business with government agencies or public corporations must have a TIN.",
+          "GRA eServices lets you register online and manage your taxes; you upload a scan of your ID."
+        ]
+      },
+      {
+        "heading": "Step 3: Other registrations to check",
+        "bullets": [
+          "National Insurance (NIS): check whether you need to register yourself and any employees.",
+          "Some businesses also need a trade licence or permit. Check with the local authority for your area.",
+          "Supplying the oil and gas sector? You'll need Local Content certification, which now has an online portal."
+        ]
+      },
+      {
+        "heading": "Running it from abroad",
+        "body": "Some registration steps need you in person at the registry, so plan them for a trip home, or appoint someone you trust with a properly executed power of attorney (see 'Property and inheritance from abroad'). Fees and forms change, so confirm the current ones with the DCRA and GRA before you go."
+      }
+    ],
+    "sources": [
+      { "title": "Deeds and Commercial Registries Authority", "url": "https://dcra.gov.gy/" },
+      { "title": "GRA: Individual and business TIN (2024)", "url": "https://gra.gov.gy/storage/2024/10/Individual-Business-TIN_Revised-2024.pdf" },
+      { "title": "GRA: TIN for sole traders and partnerships", "url": "https://www.gra.gov.gy/?p=5157" },
+      { "title": "GRA eServices", "url": "https://eservices.gra.gov.gy/" }
+    ]
+  }
+]
