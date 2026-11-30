@@ -1,0 +1,33 @@
+[
+  {
+    "title": "Before you fly",
+    "items": [
+      { "id": "pp-valid", "text": "Passport valid for your whole trip", "note": "Guyanese passport expiring soon? See the passport guide." },
+      { "id": "visa-check", "text": "Checked whether you need a visa", "note": "Rules depend on your passport. Confirm with an official Guyana embassy or consulate." },
+      { "id": "ed-form", "text": "Online ED form done (within 48 hours of the flight)", "note": "Save the emailed receipt on your phone." },
+      { "id": "bank", "text": "Told your bank you're travelling" },
+      { "id": "insurance", "text": "Travel insurance sorted" },
+      { "id": "esim", "text": "Travel eSIM installed, or plan to buy a local SIM" },
+      { "id": "pickup", "text": "Airport pickup or ride arranged" },
+      { "id": "copies", "text": "Photo/copy of passport saved separately" }
+    ]
+  },
+  {
+    "title": "When you land",
+    "items": [
+      { "id": "receipt", "text": "Show ED receipt at Immigration and Customs" },
+      { "id": "cash", "text": "Get some Guyana dollars (bank, ATM or licensed cambio)" },
+      { "id": "sim", "text": "Local SIM or eSIM working" },
+      { "id": "ride-app", "text": "Ride app downloaded and set up" },
+      { "id": "whatsapp", "text": "Shared your Guyana number with family on WhatsApp" }
+    ]
+  },
+  {
+    "title": "Before you leave Guyana",
+    "items": [
+      { "id": "ed-depart", "text": "Departure ED form done (within 48 hours)" },
+      { "id": "customs", "text": "Checked what food and goods you can bring back home" },
+      { "id": "airport-time", "text": "Ride to the airport booked with plenty of time" }
+    ]
+  }
+]

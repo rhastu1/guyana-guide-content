@@ -1,0 +1,446 @@
+[
+  {
+    "id": "arrival-ed-form",
+    "category": "Arriving",
+    "icon": "plane",
+    "title": "Before you fly: the online ED form",
+    "summary": "Guyana's embarkation/disembarkation (ED) form is done online before you travel. Here's how.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "What it is",
+        "body": "The ED form collects your passenger, flight and contact details for Immigration and Customs. It's filled in online, instead of on a paper card at the airport."
+      },
+      {
+        "heading": "When to fill it in",
+        "bullets": [
+          "The form opens no more than 48 hours before your scheduled departure and arrival times.",
+          "Do it once for arriving and again when you leave Guyana."
+        ],
+        "links": [
+          {
+            "title": "Open the ED form",
+            "url": "https://ed.gpf.gov.gy/"
+          }
+        ]
+      },
+      {
+        "heading": "What you need",
+        "bullets": [
+          "Your flight details",
+          "Passport details for everyone travelling with you (one form covers a family or group)",
+          "A working email address"
+        ]
+      },
+      {
+        "heading": "After you submit",
+        "bullets": [
+          "A confirmation receipt is emailed to you.",
+          "Save it on your phone or print it, and show it to Immigration and Customs officers when you arrive.",
+          "The official page doesn't list any fee. Be wary of websites that charge you to file it."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Online ED Form (official portal)",
+        "url": "https://ed.gpf.gov.gy/"
+      },
+      {
+        "title": "Guyana Police Force: Online ED Form instructions",
+        "url": "https://guyanapoliceforce.gy/?p=5000"
+      }
+    ]
+  },
+  {
+    "id": "arrival-first-48",
+    "category": "Arriving",
+    "icon": "phone",
+    "title": "Your first 48 hours: SIM, money and getting to town",
+    "summary": "Get connected, get some local cash and get from the airport into Georgetown safely.",
+    "lastChecked": "Draft – review before launch",
+    "sections": [
+      {
+        "heading": "Getting connected",
+        "bullets": [
+          "The two main mobile networks are Digicel and GTT.",
+          "You can buy a prepaid SIM at their stores and at many shops in town. Bring your passport to register it.",
+          "Airport SIM kiosks are convenient but often cost more than buying in town.",
+          "If your phone supports eSIM, a travel eSIM bought before you fly lets you get online the moment you land."
+        ]
+      },
+      {
+        "heading": "Money",
+        "bullets": [
+          "The currency is the Guyana dollar (GYD, written G$).",
+          "Cash is still widely used, especially for minibuses, markets and small shops. Larger hotels and stores often take cards.",
+          "Change money at a bank or licensed cambio, not with people approaching you on the street.",
+          "Tell your bank you're travelling so your card isn't blocked."
+        ]
+      },
+      {
+        "heading": "Airport to town",
+        "body": "Cheddi Jagan International Airport (CJIA) is at Timehri, south of Georgetown. Use an official airport taxi, a pickup arranged by your hotel, or a ride-hailing app (see 'Getting around Georgetown'). Agree the fare before you get in if there's no meter or app price."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "getting-around",
+    "category": "Getting around",
+    "icon": "car",
+    "title": "Getting around Georgetown",
+    "summary": "Ride-hailing apps, taxis and minibuses: which to use and when.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Ride-hailing apps",
+        "bullets": [
+          "GuyWay: all-electric ride-hailing in Georgetown, including East Bank routes and the airport, with upfront pricing.",
+          "RideGY: locally built app with fixed fares, verified drivers and trackable rides.",
+          "LehWeRide: taxi booking app from Yellow Transportation Services in Georgetown.",
+          "Book a Ride: works like Uber, but you need a local phone number to register."
+        ],
+        "links": [
+          {
+            "title": "GuyWay",
+            "url": "https://guyway.gy/"
+          },
+          {
+            "title": "LehWeRide (App Store)",
+            "url": "https://apps.apple.com/us/app/lehweride/id1497001909"
+          },
+          {
+            "title": "Book a Ride (App Store)",
+            "url": "https://apps.apple.com/us/app/bookaridegy/id1541296701"
+          }
+        ]
+      },
+      {
+        "heading": "Taxis",
+        "body": "Taxis are common and many work from taxi bases you can phone. If there's no app price, agree the fare before the trip starts. At night, it's safer to book a taxi or app ride than to flag one down on the street."
+      },
+      {
+        "heading": "Minibuses",
+        "body": "Minibuses are the cheapest way around and run numbered routes. They can be crowded and fast. Keep small bills handy and your phone out of sight."
+      },
+      {
+        "heading": "Driving",
+        "body": "Guyana drives on the left. If you plan to rent a car, check which licence or permit the rental company and the police require before you arrive."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "passport-ny",
+    "category": "Paperwork",
+    "icon": "passport",
+    "title": "Getting a new Guyana passport from New York",
+    "summary": "Guyana passports last five years and can't be renewed. You apply for a new one by appointment.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Key facts",
+        "bullets": [
+          "Passports are valid for 5 years and are not renewed. When yours is expired or has less than 6 months left, you apply for a new one.",
+          "Mail-in applications are no longer accepted. You must book an appointment.",
+          "Fee at the New York Consulate: US$100 (cash in person, debit/credit card, or money order payable to 'Consulate General of Guyana, New York').",
+          "Applications are sent to Georgetown. Expect about 2–3 months."
+        ],
+        "links": [
+          {
+            "title": "Book a passport appointment",
+            "url": "https://pp.gpf.gov.gy/"
+          },
+          {
+            "title": "NY Consulate passport page",
+            "url": "https://guyanaconsulatenewyork.org/?p=474"
+          }
+        ]
+      },
+      {
+        "heading": "If your details haven't changed (blue passport)",
+        "bullets": [
+          "Your current passport, plus one colour photocopy of the photo (bio-data) page",
+          "Completed application form in black ink and BLOCK CAPITALS",
+          "Two identical colour photos (see photo rules below)",
+          "The US$100 fee"
+        ]
+      },
+      {
+        "heading": "If your name or details changed",
+        "body": "Bring everything above, plus the original and one photocopy of the document that proves the change, for example a marriage certificate, divorce decree, deed poll, adoption certificate or citizenship certificate."
+      },
+      {
+        "heading": "If you still have an old green passport",
+        "bullets": [
+          "Your old passport plus a colour photocopy of pages 1–5",
+          "Your original birth certificate plus one copy",
+          "Two photos, the completed form and the fee"
+        ]
+      },
+      {
+        "heading": "Lost, stolen or damaged passport",
+        "bullets": [
+          "A police report (get it as soon as possible)",
+          "Original birth, registration or naturalisation certificate",
+          "An original notarised affidavit explaining what happened",
+          "Valid photo ID and the completed form",
+          "A fire department report if the passport was lost in a fire"
+        ]
+      },
+      {
+        "heading": "Photo rules",
+        "bullets": [
+          "Two identical colour photos, between 32×26 mm and 45×35 mm",
+          "Plain white background, no shadows, neutral expression",
+          "Full face, eyes and ears visible. No sunglasses, no head covering except for religious reasons",
+          "Remove facial piercings and contact lenses; only small earrings for women, none for men",
+          "A biometric photo is also taken at your appointment"
+        ]
+      },
+      {
+        "heading": "Tips to avoid delays",
+        "bullets": [
+          "Make sure your name matches exactly on the form and every document.",
+          "Write dates in the Guyanese style (day/month/year).",
+          "Keep your signature inside its box on page 2.",
+          "Bring originals AND photocopies of every supporting document.",
+          "Children under 16 must come with a parent or guardian."
+        ]
+      },
+      {
+        "heading": "New: online passport system",
+        "body": "Guyana launched an online passport application and appointment system on 15 June 2026. The New York Consulate's appointment link points to it. Check the consulate site for how it applies to you."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NY Consulate: passport requirements",
+        "url": "https://guyanaconsulatenewyork.org/?p=474"
+      },
+      {
+        "title": "Online passport appointments",
+        "url": "https://pp.gpf.gov.gy/"
+      },
+      {
+        "title": "NY Consulate: consular fees",
+        "url": "https://guyanaconsulatenewyork.org/?p=757"
+      }
+    ]
+  },
+  {
+    "id": "certificates-abroad",
+    "category": "Paperwork",
+    "icon": "certificate",
+    "title": "Birth, marriage or death certificates from abroad",
+    "summary": "Order a copy of a Guyanese birth, marriage or death certificate through the consulate.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Who can apply",
+        "body": "The birth, marriage or death must already be registered in Guyana's General Register Office (GRO)."
+      },
+      {
+        "heading": "Through the New York Consulate",
+        "bullets": [
+          "Get the application form from the consulate website or office and fill it in.",
+          "Fee: US$10 per application, plus US$23 if you want the certificate posted back to you.",
+          "Pay by cash, debit/credit card, or money order payable to 'Consulate General of Guyana New York'.",
+          "Applying for someone else? Bring valid photo ID of your own."
+        ],
+        "links": [
+          {
+            "title": "Consulate forms",
+            "url": "https://guyanaconsulatenewyork.org/docs/forms"
+          }
+        ]
+      },
+      {
+        "heading": "How long it takes",
+        "body": "Consulates send the application to the GRO in Georgetown. Through the Washington embassy, processing takes about 2–3 months. The GRO also offers online applications."
+      },
+      {
+        "heading": "When it arrives",
+        "body": "Check every name and date straight away. If there's a mistake, return it through the consulate so the GRO can correct it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NY Consulate: certificates",
+        "url": "https://guyanaconsulatenewyork.org/certificates"
+      },
+      {
+        "title": "Embassy of Guyana (Washington): certificates",
+        "url": "https://guyanaembassydc.org/certificates"
+      },
+      {
+        "title": "General Register Office",
+        "url": "https://gro.moha.gov.gy/"
+      }
+    ]
+  },
+  {
+    "id": "overseas-birth",
+    "category": "Paperwork",
+    "icon": "baby",
+    "title": "Registering a child born abroad as Guyanese",
+    "summary": "If a parent was born in Guyana, a child born overseas can be registered, then get a Guyana passport.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "Who qualifies",
+        "bullets": [
+          "At least one parent named on the foreign birth certificate must be Guyanese by birth.",
+          "The person being registered must have been born after 26 May 1966."
+        ]
+      },
+      {
+        "heading": "What to bring (New York Consulate)",
+        "bullets": [
+          "The original foreign birth certificate of the person being registered (the consulate keeps it)",
+          "Proof of birth of the Guyanese parent",
+          "The Guyanese parent's original birth certificate and their ID or passport",
+          "Fee: US$20 (cash, debit/credit card or money order)"
+        ],
+        "links": [
+          {
+            "title": "Consulate forms",
+            "url": "https://guyanaconsulatenewyork.org/docs/forms"
+          }
+        ]
+      },
+      {
+        "heading": "What happens next",
+        "body": "A copy of the registration goes to the General Register Office in Guyana. Once you receive the Certificate of Registration of Birth, the person can apply for a Guyana passport."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NY Consulate: overseas birth registration",
+        "url": "https://guyanaconsulatenewyork.org/certificates"
+      }
+    ]
+  },
+  {
+    "id": "police-clearance",
+    "category": "Paperwork",
+    "icon": "shield",
+    "title": "Guyana police clearance from abroad",
+    "summary": "Need a Guyana Police Certificate of Character for a job or immigration? You can start at the consulate.",
+    "lastChecked": "30 Nov 2026",
+    "sections": [
+      {
+        "heading": "What it is",
+        "body": "A Police Certificate of Character from the Guyana Police Force shows whether you have any recorded convictions in Guyana. Employers and immigration offices often ask for it."
+      },
+      {
+        "heading": "Applying through the New York Consulate",
+        "bullets": [
+          "The application form is available from the consulate",
+          "A copy of your birth certificate and Guyana passport",
+          "Three recent photographs"
+        ],
+        "links": [
+          {
+            "title": "Get the form",
+            "url": "https://guyanaconsulatenewyork.org/docs/forms"
+          }
+        ]
+      },
+      {
+        "heading": "Before you go",
+        "bullets": [
+          "Ask the consulate about the current fee, processing time and whether you need fingerprints taken.",
+          "Start early. Clearances are processed in Georgetown and can take a while.",
+          "If you live in Guyana, you apply at the police clearance office instead."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NY Consulate: police clearance",
+        "url": "https://guyanaconsulatenewyork.org/?p=500"
+      },
+      {
+        "title": "NY Consulate: forms",
+        "url": "https://guyanaconsulatenewyork.org/docs/forms"
+      }
+    ]
+  },
+  {
+    "id": "everyday-tips",
+    "category": "Living & visiting",
+    "icon": "tips",
+    "title": "Everyday tips locals wish visitors knew",
+    "summary": "Small things that make a trip or move to Guyana smoother.",
+    "lastChecked": "Draft – review before launch",
+    "sections": [
+      {
+        "heading": "Good to know",
+        "bullets": [
+          "English is the official language. Guyanese Creole (Creolese) is what you'll hear most on the street.",
+          "Guyana drives on the left.",
+          "The rainy seasons are roughly May–July and December–January. Pack a light rain jacket any time of year.",
+          "WhatsApp is the main way people and many businesses communicate.",
+          "Carry a copy of your passport and keep the original somewhere safe."
+        ]
+      },
+      {
+        "heading": "Staying safe",
+        "bullets": [
+          "Use booked taxis or ride apps at night rather than walking.",
+          "Keep phones and jewellery out of sight in busy areas.",
+          "Stick to licensed tour operators for trips into the interior."
+        ],
+        "links": [
+          {
+            "title": "Book licensed tours",
+            "url": "https://booking.guyanatourism.com/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guyana Tourism Authority booking site",
+        "url": "https://booking.guyanatourism.com/"
+      }
+    ]
+  },
+  {
+    "id": "explore",
+    "category": "Living & visiting",
+    "icon": "explore",
+    "title": "Plan a trip into the interior",
+    "summary": "Kaieteur Falls, the Rupununi savannahs and eco-lodges: how to book safely.",
+    "lastChecked": "Draft – review before launch",
+    "sections": [
+      {
+        "heading": "Popular trips",
+        "bullets": [
+          "Kaieteur Falls: usually a day trip by small plane from Georgetown",
+          "The Rupununi: savannahs, wildlife and Indigenous-run eco-lodges",
+          "Iwokrama rainforest and its canopy walkway",
+          "Shell Beach and the Essequibo River islands"
+        ]
+      },
+      {
+        "heading": "Booking",
+        "body": "Interior trips depend on small flights, river transport and weather, so book with licensed operators. The Guyana Tourism Authority's official booking site only lists licensed tour companies, eco-lodges, resorts and hotels.",
+        "links": [
+          {
+            "title": "Book tours (Guyana Tourism Authority)",
+            "url": "https://booking.guyanatourism.com/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guyana Tourism Authority booking site",
+        "url": "https://booking.guyanatourism.com/"
+      }
+    ]
+  }
+]

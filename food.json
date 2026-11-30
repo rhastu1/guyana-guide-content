@@ -1,0 +1,12 @@
+[
+  { "name": "Pepperpot", "description": "Guyana's national dish: a dark, rich meat stew made with cassareep (cassava extract) and spices. A Christmas morning tradition, eaten with plait bread." },
+  { "name": "Cook-up rice", "description": "Rice cooked with peas, coconut milk and meats, all in one pot. A Saturday and New Year's favourite." },
+  { "name": "Metemgee", "description": "A hearty one-pot of ground provisions (cassava, eddoes, plantain, yam) and dumplings in coconut milk, often with fried fish." },
+  { "name": "Roti and curry", "description": "Soft, flaky roti served with chicken, goat, duck or vegetable curry. Found everywhere." },
+  { "name": "Chow mein", "description": "Guyanese-style chow mein with a local twist, a legacy of Chinese-Guyanese cooking." },
+  { "name": "Bake and saltfish", "description": "Fried dough (bake) with seasoned salted fish. A classic breakfast." },
+  { "name": "Pholourie", "description": "Fried split-pea dough balls served with sour (mango or tamarind chutney). Popular street snack." },
+  { "name": "Cheese roll", "description": "Pastry rolled around a spicy cheese filling. A must at parties and bakeries." },
+  { "name": "Black cake", "description": "A dense, dark Christmas fruitcake soaked with rum and wine." },
+  { "name": "Fruits and drinks", "description": "Try fresh coconut water, sorrel at Christmas, mauby, and local fruits like guinep, jamoon and sapodilla when in season." }
+]

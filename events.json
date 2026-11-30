@@ -1,0 +1,13 @@
+[
+  { "name": "Mashramani (Republic Day)", "month": 2, "when": "23 February", "description": "Guyana's biggest street festival, with costume bands, floats, steel pan and calypso celebrating the Republic." },
+  { "name": "Phagwah (Holi)", "month": 3, "when": "February or March (date varies)", "description": "Hindu spring festival of colours. Expect powder, water and lots of celebration in the streets." },
+  { "name": "Easter and kite flying", "month": 4, "when": "March or April (date varies)", "description": "Easter Monday is kite-flying day. Families fill the seawalls and open spaces." },
+  { "name": "Rupununi Rodeo", "month": 4, "when": "Easter weekend, Lethem", "description": "Cowboys, bull riding and savannah culture in the Rupununi." },
+  { "name": "Arrival Day", "month": 5, "when": "5 May", "description": "Marks the arrival of East Indian indentured labourers in 1838 and celebrates all who came to Guyana." },
+  { "name": "Independence Day", "month": 5, "when": "26 May", "description": "Guyana's independence from Britain in 1966, with flag raisings and celebrations." },
+  { "name": "CARICOM Day", "month": 7, "when": "First Monday in July", "description": "Celebrates the Caribbean Community, which is headquartered in Georgetown." },
+  { "name": "Emancipation Day", "month": 8, "when": "1 August", "description": "Remembers the end of slavery, with African heritage festivals, food and drumming." },
+  { "name": "Amerindian Heritage Month", "month": 9, "when": "September", "description": "Celebrates Guyana's Indigenous peoples, with a heritage village, crafts and traditional food." },
+  { "name": "Diwali", "month": 11, "when": "October or November (date varies)", "description": "The Hindu festival of lights. Homes glow with diyas, and there's a motorcade of lit floats." },
+  { "name": "Christmas season", "month": 12, "when": "December", "description": "Pepperpot, black cake, garlic pork and sorrel, plus plenty of parties as the diaspora comes home." }
+]
