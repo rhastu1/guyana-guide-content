@@ -1,7 +1,7 @@
 [
   {
     "id": "plus-remigrant",
-    "category": "Plus guides",
+    "category": "In-depth",
     "icon": "plane",
     "plus": true,
     "title": "Moving back to Guyana for good (re-migrant status)",
@@ -65,7 +65,7 @@
   },
   {
     "id": "plus-property",
-    "category": "Plus guides",
+    "category": "In-depth",
     "icon": "certificate",
     "plus": true,
     "title": "Property and inheritance from abroad",
@@ -130,7 +130,7 @@
   },
   {
     "id": "plus-business",
-    "category": "Plus guides",
+    "category": "In-depth",
     "icon": "money",
     "plus": true,
     "title": "Starting a small business in Guyana",
