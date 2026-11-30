@@ -1,0 +1,122 @@
+[
+  {
+    "id": "passport",
+    "title": "Get a new Guyana passport",
+    "icon": "passport",
+    "intro": "Answer three quick questions and get the exact documents you need. Guyana passports last 5 years and can't be renewed, so you apply for a new one.",
+    "followUpWeeks": 10,
+    "source": "https://guyanaconsulatenewyork.org/?p=474",
+    "questions": [
+      {
+        "id": "where",
+        "text": "Where will you apply?",
+        "options": [
+          { "id": "ny", "label": "Guyana Consulate in New York" },
+          { "id": "other", "label": "Another Guyana embassy or consulate" },
+          { "id": "gy", "label": "In Guyana" }
+        ]
+      },
+      {
+        "id": "type",
+        "text": "Which passport do you have now?",
+        "options": [
+          { "id": "blue", "label": "Blue passport (machine-readable)" },
+          { "id": "green", "label": "Old green passport" },
+          { "id": "lost", "label": "It was lost, stolen or damaged" }
+        ]
+      },
+      {
+        "id": "changed",
+        "text": "Has your name or any other detail changed since your last passport?",
+        "options": [
+          { "id": "no", "label": "No, everything is the same" },
+          { "id": "yes", "label": "Yes (for example, married name)" }
+        ]
+      }
+    ],
+    "items": [
+      { "text": "Book an appointment online", "note": "Mail-in applications are no longer accepted.", "when": { "where": ["ny"] } },
+      { "text": "Check the current fee, forms and appointment rules with your embassy or consulate", "when": { "where": ["other"] } },
+      { "text": "Start your application and book an appointment on Guyana's online passport system", "when": { "where": ["gy"] } },
+      { "text": "Fill in the application form in black ink and BLOCK CAPITALS", "note": "Use day/month/year dates and keep your signature inside its box." },
+      { "text": "Two identical colour photos, 32×26 mm to 45×35 mm", "note": "Plain white background, neutral face, no glasses, no earrings for men." },
+      { "text": "Your current passport", "when": { "type": ["blue", "green"] } },
+      { "text": "One colour photocopy of your passport's photo page", "when": { "type": ["blue"] } },
+      { "text": "One colour photocopy of pages 1–5 of your old passport", "when": { "type": ["green"] } },
+      { "text": "Your original birth certificate, plus one photocopy", "when": { "type": ["green", "lost"] } },
+      { "text": "A police report about the lost or stolen passport", "when": { "type": ["lost"] } },
+      { "text": "An original notarised affidavit explaining what happened", "when": { "type": ["lost"] } },
+      { "text": "Valid photo ID", "when": { "type": ["lost"] } },
+      { "text": "Original and one photocopy of the document showing the change", "note": "For example, marriage certificate, divorce decree or deed poll.", "when": { "changed": ["yes"] } },
+      { "text": "US$100 fee (cash in person, card or money order)", "note": "Money orders payable to \"Consulate General of Guyana, New York\".", "when": { "where": ["ny"] } },
+      { "text": "Check every name matches exactly across the form and your documents" }
+    ]
+  },
+  {
+    "id": "certificate",
+    "title": "Order a birth, marriage or death certificate",
+    "icon": "certificate",
+    "intro": "Order a copy of a Guyanese certificate through the Guyana Consulate in New York. The record must already be registered in Guyana.",
+    "followUpWeeks": 12,
+    "source": "https://guyanaconsulatenewyork.org/certificates",
+    "questions": [
+      {
+        "id": "who",
+        "text": "Whose certificate is it?",
+        "options": [
+          { "id": "me", "label": "Mine" },
+          { "id": "other", "label": "Someone else's" }
+        ]
+      },
+      {
+        "id": "post",
+        "text": "How will you get it?",
+        "options": [
+          { "id": "collect", "label": "Collect it from the consulate" },
+          { "id": "mail", "label": "Have it mailed to me" }
+        ]
+      }
+    ],
+    "items": [
+      { "text": "Download and fill in the application form" },
+      { "text": "US$10 application fee (cash, card or money order)" },
+      { "text": "US$23 extra for return postage", "when": { "post": ["mail"] } },
+      { "text": "Your own valid photo ID", "note": "Needed when applying for someone else.", "when": { "who": ["other"] } },
+      { "text": "A copy of the old certificate, if you have one", "note": "Helpful, not required." },
+      { "text": "When it arrives, check every name and date", "note": "If there's a mistake, return it through the consulate for correction." }
+    ]
+  },
+  {
+    "id": "overseas-birth",
+    "title": "Register a child born abroad as Guyanese",
+    "icon": "baby",
+    "intro": "If a parent was born in Guyana, a child born overseas (after 26 May 1966) can be registered, then apply for a Guyana passport.",
+    "followUpWeeks": 12,
+    "source": "https://guyanaconsulatenewyork.org/certificates",
+    "questions": [],
+    "items": [
+      { "text": "Original foreign birth certificate of the person being registered", "note": "The consulate keeps it." },
+      { "text": "Proof the parent was born in Guyana", "note": "That parent must be named on the foreign birth certificate." },
+      { "text": "The Guyanese parent's original birth certificate" },
+      { "text": "The Guyanese parent's ID or passport" },
+      { "text": "US$20 fee (cash, card or money order)" },
+      { "text": "After you receive the Certificate of Registration, apply for the Guyana passport" }
+    ]
+  },
+  {
+    "id": "police-clearance",
+    "title": "Get a Guyana police clearance",
+    "icon": "shield",
+    "intro": "Apply for a Guyana Police Certificate of Character from abroad through the consulate.",
+    "followUpWeeks": 8,
+    "source": "https://guyanaconsulatenewyork.org/?p=500",
+    "questions": [],
+    "items": [
+      { "text": "Get the application form from the consulate" },
+      { "text": "Copy of your birth certificate" },
+      { "text": "Copy of your Guyana passport" },
+      { "text": "Three recent photographs" },
+      { "text": "Ask the consulate about the fee, processing time and whether fingerprints are needed" }
+    ]
+  }
+]
