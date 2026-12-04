@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>List your place – Guyana Guide by Ruble</title>
+<meta name="description" content="Own a rental in Guyana? Ask to be listed free in the Places to stay section of the Guyana Guide app.">
+<meta property="og:title" content="List your Guyana rental free in Guyana Guide">
+<meta property="og:description" content="Reach visitors and Guyanese coming home. Free for our first hosts.">
+<meta property="og:image" content="https://rhastu1.github.io/guyana-guide-content/share.jpg">
+<link rel="stylesheet" href="style.css">
+<style>
+  form{background:#fff;border-radius:14px;padding:20px;margin-top:16px}
+  label{display:block;font-weight:600;margin-top:16px}
+  .hint{font-weight:400;color:#666;font-size:.9rem}
+  input,select,textarea{width:100%;font:inherit;padding:10px 12px;margin-top:6px;border:1px solid #ccc;border-radius:10px;background:#fff}
+  textarea{min-height:110px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:560px){.row{grid-template-columns:1fr}}
+  .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-top:18px}
+  .check input{width:auto;margin-top:5px}
+  button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--green);color:#fff;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+  ul.perks{padding-left:20px}
+  #done{display:none}
+  .err{color:var(--red);font-weight:600;margin-top:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="display:block">
+  <div style="display:flex;align-items:center;gap:16px">
+    <img src="icon.png" alt="Guyana Guide app icon">
+    <div><h1>List your place</h1><p>Free for our first hosts in Guyana.</p></div>
+  </div>
+  <nav><a href="./">Support</a><a href="privacy.html">Privacy policy</a></nav>
+</div></header>
+<main class="wrap">
+  <p>Guyana Guide is a free iPhone app for visitors, newcomers and Guyanese coming home. Its <strong>Places to stay</strong> section lists rentals we have checked, so travellers can book with confidence.</p>
+  <ul class="perks">
+    <li><strong>Free listing</strong> for our first hosts.</li>
+    <li>Guests book <strong>on your Airbnb listing</strong>, or contact you on <strong>WhatsApp</strong> if you're not on Airbnb. We never take bookings or payments.</li>
+    <li>A <strong>GTA licensed</strong> badge if your place holds a Guyana Tourism Authority licence.</li>
+  </ul>
+  <p>Fill in the form below. It opens an email with your details for you to send. We'll reply to confirm your place and ask for 2–3 photos.</p>
+
+  <form id="f" novalidate>
+    <label>Your name<input name="Host name" required autocomplete="name"></label>
+    <div class="row">
+      <label>Your email<input name="Host email" type="email" required autocomplete="email"></label>
+      <label>WhatsApp number <span class="hint">(with country code)</span><input name="WhatsApp" placeholder="+592 600 0000" autocomplete="tel"></label>
+    </div>
+    <label>Name of your place<input name="Place name" required placeholder="e.g. Bel Air Garden Apartment"></label>
+    <div class="row">
+      <label>Area
+        <select name="Area" required>
+          <option value="">Choose…</option>
+          <option>Georgetown</option><option>East Bank Demerara</option><option>East Coast Demerara</option>
+          <option>West Demerara</option><option>Berbice</option><option>Essequibo</option>
+          <option>Linden</option><option>Bartica</option><option>Lethem &amp; Rupununi</option><option>Other</option>
+        </select>
+      </label>
+      <label>Type
+        <select name="Type" required>
+          <option value="">Choose…</option>
+          <option>Apartment</option><option>Whole house</option><option>Private room</option>
+          <option>Guesthouse</option><option>Lodge</option><option>Other</option>
+        </select>
+      </label>
+    </div>
+    <div class="row">
+      <label>Sleeps how many people?<input name="Sleeps" type="number" min="1" max="50" required></label>
+      <label>Price per night <span class="hint">(US$ range)</span><input name="Price per night (US$)" required placeholder="e.g. 60–90"></label>
+    </div>
+    <label>Airbnb link <span class="hint">(if you're on Airbnb)</span><input name="Airbnb link" type="url" placeholder="https://www.airbnb.com/rooms/…"></label>
+    <label>GTA licence number <span class="hint">(optional)</span><input name="GTA licence number"></label>
+    <label>Describe your place <span class="hint">(what's nearby, who it suits, parking, AC, Wi-Fi, generator…)</span><textarea name="Description" required></textarea></label>
+    <label class="check"><input type="checkbox" id="ok" required>
+      <span>I own or manage this place, the details are accurate, and I agree that Guyana Guide may list it, check it, and remove it at any time.</span></label>
+    <div class="err" id="err"></div>
+    <button type="submit">Send my details</button>
+  </form>
+
+  <div id="done" class="note">
+    <p><strong>Thank you!</strong> Your email app should have opened with your details. Press <strong>Send</strong> there to finish.</p>
+    <p>If nothing opened, email your details to <a href="mailto:hastuscream@gmail.com">hastuscream@gmail.com</a> with the subject "List my place".</p>
+  </div>
+
+  <p class="note">Guyana Guide is an independent app. It is not affiliated with Airbnb or the Guyana Tourism Authority. Listings are free during launch; we may offer paid featured spots later, and existing hosts will be told first.</p>
+</main>
+<footer class="wrap">© 2026 Ruble Hastu</footer>
+<script>
+document.getElementById('f').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target, err = document.getElementById('err');
+  var missing = [];
+  Array.prototype.forEach.call(f.querySelectorAll('[required]'), function (el) {
+    if (el.type === 'checkbox' ? !el.checked : !el.value.trim()) missing.push(el.name || 'the agreement box');
+  });
+  var wa = f.querySelector('[name="WhatsApp"]').value.trim();
+  var air = f.querySelector('[name="Airbnb link"]').value.trim();
+  if (!wa && !air) missing.push('a WhatsApp number or Airbnb link');
+  if (missing.length) { err.textContent = 'Please fill in: ' + missing.join(', ') + '.'; return; }
+  err.textContent = '';
+  var lines = [];
+  Array.prototype.forEach.call(f.querySelectorAll('input[name],select[name],textarea[name]'), function (el) {
+    lines.push(el.name + ': ' + (el.value.trim() || '-'));
+  });
+  lines.push('', 'Agreed to listing terms: yes');
+  var subject = 'List my place: ' + f.querySelector('[name="Place name"]').value.trim();
+  window.location.href = 'mailto:hastuscream@gmail.com?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(lines.join('\n'));
+  document.getElementById('done').style.display = 'block';
+});
+</script>
+</body>
+</html>
