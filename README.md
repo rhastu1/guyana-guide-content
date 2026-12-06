@@ -1,6 +1,6 @@
 # Guyana Guide content
 
-Live guide content for the **Guyana Guide by Ruble** app.
+Live guide content for the **Guyana Guide by Ruble™** app.
 
 The app downloads these files each time it opens, so changes here reach users without an App Store update.
 If a file is missing or broken, the app keeps using its last good copy.
