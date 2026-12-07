@@ -1,0 +1,47 @@
+name: Cricket scores
+
+# Refreshes cricket.json for the app every 10 minutes. The script decides
+# whether a call to CricketData.org is needed, so most runs cost nothing.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cricket-scores
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the current scores file
+        run: |
+          if git fetch --depth=1 origin cricket-data 2>/dev/null; then
+            git show origin/cricket-data:cricket.json > prev.json || echo '{}' > prev.json
+          else
+            echo '{}' > prev.json
+          fi
+
+      - name: Update scores
+        env:
+          CRICKETDATA_API_KEY: ${{ secrets.CRICKETDATA_API_KEY }}
+        run: python3 tools/cricket_update.py prev.json out.json
+
+      - name: Publish to the cricket-data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -f out.json ]; then exit 0; fi
+          mkdir pub && cp out.json pub/cricket.json && cd pub
+          git init -q -b cricket-data
+          git add cricket.json
+          git -c user.name="cricket-scores" -c user.email="actions@users.noreply.github.com" \
+            commit -q -m "Update cricket scores"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cricket-data
