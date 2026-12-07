@@ -134,7 +134,7 @@ def state_for(m):
 
 def convert(m, series_name=""):
     """CricAPI match -> the app's match, or None if no West Indies/Guyana team plays."""
-    teams = [str(t) for t in (m.get("teams") or [])][:2]
+    teams = [" ".join(str(t).split()) for t in (m.get("teams") or [])][:2]
     if len(teams) < 2:
         return None
     tags = set()
@@ -145,7 +145,7 @@ def convert(m, series_name=""):
     shorts = {}
     for ti in m.get("teamInfo") or []:
         if ti.get("name"):
-            shorts[str(ti["name"])] = str(ti.get("shortname") or "")
+            shorts[" ".join(str(ti["name"]).split())] = str(ti.get("shortname") or "").strip()
     scores = team_scores(m, teams)
     start = parse_time(m.get("dateTimeGMT")) or parse_time(m.get("date"))
     state = state_for(m)

@@ -24,7 +24,7 @@ jobs:
       - name: Get the current scores file
         run: |
           if git fetch --depth=1 origin cricket-data 2>/dev/null; then
-            git show origin/cricket-data:cricket.json > prev.json || echo '{}' > prev.json
+            git show FETCH_HEAD:cricket.json > prev.json || echo '{}' > prev.json
           else
             echo '{}' > prev.json
           fi
