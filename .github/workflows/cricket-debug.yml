@@ -1,0 +1,13 @@
+name: Cricket debug (one-off)
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch --depth=1 origin cricket-data && git show FETCH_HEAD:cricket.json > prev.json
+          python3 tools/cricket_debug.py
+        env:
+          CRICKETDATA_API_KEY: ${{ secrets.CRICKETDATA_API_KEY }}
