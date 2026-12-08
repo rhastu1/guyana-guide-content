@@ -6,9 +6,12 @@ def get(ep, **p):
     url = f"https://api.cricapi.com/v1/{ep}?" + urllib.parse.urlencode(p)
     with urllib.request.urlopen(url, timeout=20) as r:
         return json.load(r)
-cur = get("currentMatches", offset=0)
-print("status", cur.get("status"), "info", {k: v for k, v in (cur.get("info") or {}).items() if k != "apikey"})
-for m in cur.get("data") or []:
+rows = []
+for off in (0, 25, 50):
+    cur = get("currentMatches", offset=off)
+    rows += cur.get("data") or []
+print("rows", len(rows))
+for m in rows:
     if "West Indies" in (m.get("name") or "") or "Pakistan W" in (m.get("name") or ""):
         print(json.dumps({k: m.get(k) for k in ("id", "name", "status", "matchStarted", "matchEnded", "dateTimeGMT", "score")}))
 prev = json.load(open("prev.json"))
