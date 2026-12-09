@@ -1,0 +1,213 @@
+[
+ {
+  "id": "kaieteur",
+  "name": "Kaieteur Falls",
+  "area": "Day trips",
+  "icon": "waterfall",
+  "summary": "One of the world's most powerful single-drop waterfalls, deep in the rainforest.",
+  "howTo": "By small plane · about 1 hr from Georgetown",
+  "sections": [
+   {
+    "title": "About",
+    "body": "The Potaro River drops 226 m (741 ft) in one single plunge inside Kaieteur National Park. That's about four and a half times the height of Niagara Falls."
+   },
+   {
+    "title": "Getting there",
+    "body": "Most visitors take a day tour by small plane from Ogle Airport (Eugene F. Correia International) in Georgetown. The flight is about 50 minutes to an hour each way, with around two hours at the falls. Going overland takes several days."
+   },
+   {
+    "title": "Best time to go",
+    "body": "The falls are fullest during and just after the rainy seasons (roughly May to August and December to January). Low cloud can delay flights, so keep the next day free if you can."
+   },
+   {
+    "title": "Good to know",
+    "body": "Many tours add Orinduik Falls. Wear good shoes and bring a rain jacket. Some viewpoints have no railings, so keep children close."
+   }
+  ],
+  "link": {
+   "label": "Protected Areas Commission",
+   "url": "https://www.pac.gov.gy"
+  },
+  "mapQuery": "Kaieteur Falls, Guyana"
+ },
+ {
+  "id": "orinduik",
+  "name": "Orinduik Falls",
+  "area": "Day trips",
+  "icon": "waterfall",
+  "summary": "Wide, stepped falls on the Ireng River at the border with Brazil.",
+  "howTo": "Usually combined with a Kaieteur plane tour",
+  "sections": [
+   {
+    "title": "About",
+    "body": "The Ireng River tumbles over broad, low steps of reddish rock along the Guyana–Brazil border, in open savannah country."
+   },
+   {
+    "title": "Getting there",
+    "body": "Most people visit on a combined Kaieteur and Orinduik day tour by small plane from Ogle Airport in Georgetown."
+   },
+   {
+    "title": "Good to know",
+    "body": "Bring swimwear: the shallow pools are popular for a dip. The rocks can be slippery."
+   }
+  ],
+  "mapQuery": "Orinduik Falls, Guyana"
+ },
+ {
+  "id": "st-georges",
+  "name": "St George's Cathedral",
+  "area": "Georgetown",
+  "icon": "church",
+  "summary": "One of the tallest wooden churches in the world, at about 43.5 m (143 ft).",
+  "howTo": "Church Street, central Georgetown",
+  "sections": [
+   {
+    "title": "About",
+    "body": "This Anglican cathedral, built mainly of greenheart timber, was consecrated in 1894 and completed in 1899. It is a national monument and the seat of the Bishop of Guyana."
+   },
+   {
+    "title": "Good to know",
+    "body": "Restoration work has been going on in recent years, so parts may be closed. Dress respectfully if you go inside."
+   }
+  ],
+  "link": {
+   "label": "St George's Cathedral",
+   "url": "https://stgeorges.org.gy"
+  },
+  "mapQuery": "St George's Cathedral, Church Street, Georgetown, Guyana"
+ },
+ {
+  "id": "stabroek",
+  "name": "Stabroek Market",
+  "area": "Georgetown",
+  "icon": "market",
+  "summary": "Guyana's best-known market, under its iron clock tower from 1881.",
+  "howTo": "Water Street, central Georgetown",
+  "sections": [
+   {
+    "title": "About",
+    "body": "The iron and steel market building and its four-faced clock tower were built in 1880–1881 by an American iron company. Inside you'll find fruit, vegetables, fish, spices and household goods."
+   },
+   {
+    "title": "Good to know",
+    "body": "Go in the morning, when it's busiest and the produce is freshest. Keep your phone and wallet out of sight, as you would in any crowded market."
+   }
+  ],
+  "link": {
+   "label": "National Trust of Guyana",
+   "url": "https://nationaltrust.gov.gy/history-of-georgetown/historic-stabroek/"
+  },
+  "mapQuery": "Stabroek Market, Georgetown, Guyana"
+ },
+ {
+  "id": "seawall",
+  "name": "Georgetown Seawall",
+  "area": "Georgetown",
+  "icon": "waves",
+  "summary": "Walk the seawall at sunset, a Georgetown tradition.",
+  "howTo": "Along the coast, from Kingston eastwards",
+  "sections": [
+   {
+    "title": "About",
+    "body": "Much of Georgetown lies below sea level at high tide, and the seawall keeps the Atlantic out. Its wide promenade is a favourite place to walk, jog and lime."
+   },
+   {
+    "title": "Best time to go",
+    "body": "Late afternoon and evening, especially on Sundays, when families come out and vendors sell snacks and drinks."
+   }
+  ],
+  "mapQuery": "Georgetown Seawall, Guyana"
+ },
+ {
+  "id": "botanical",
+  "name": "Botanical Gardens",
+  "area": "Georgetown",
+  "icon": "park",
+  "summary": "Ponds, palms and giant water lilies in the city, beside the Guyana Zoo.",
+  "howTo": "Vlissengen Road, Georgetown",
+  "sections": [
+   {
+    "title": "About",
+    "body": "Look for the Victoria amazonica water lily, Guyana's national flower, and the old cast-iron 'kissing bridges' over the ponds. The Guyana Zoo is in the same grounds."
+   },
+   {
+    "title": "Best time to go",
+    "body": "Morning or late afternoon, when it's cooler."
+   }
+  ],
+  "mapQuery": "Botanical Gardens, Georgetown, Guyana"
+ },
+ {
+  "id": "fort-zeelandia",
+  "name": "Fort Zeelandia",
+  "area": "Day trips",
+  "icon": "fort",
+  "summary": "Ruins of an 18th-century Dutch brick fort on Fort Island in the Essequibo River.",
+  "howTo": "By boat from Parika",
+  "sections": [
+   {
+    "title": "About",
+    "body": "Fort Zeelandia was built in the 1740s and was the seat of the Dutch colony of Essequibo. The nearby Court of Policy building on the island is now a museum."
+   },
+   {
+    "title": "Getting there",
+    "body": "Drive about an hour from Georgetown to Parika, then go by boat. The Parika–Bartica ferry stops at Fort Island, and many Essequibo river tours include it."
+   }
+  ],
+  "mapQuery": "Fort Zeelandia, Fort Island, Guyana"
+ },
+ {
+  "id": "iwokrama",
+  "name": "Iwokrama Canopy Walkway",
+  "area": "Interior",
+  "icon": "forest",
+  "summary": "Suspension bridges up to 30 m high through protected rainforest.",
+  "howTo": "Plan 2–3 days · tour recommended",
+  "sections": [
+   {
+    "title": "About",
+    "body": "About 154 m of bridges and platforms reach up to 30 m above the forest floor in the Iwokrama Forest. Atta Rainforest Lodge is a short walk from the walkway."
+   },
+   {
+    "title": "Getting there",
+    "body": "Usually as part of an interior tour: by road towards Lethem, or by small plane to a nearby airstrip and then by 4x4."
+   },
+   {
+    "title": "Best time to go",
+    "body": "Dawn and late afternoon are best for birds and monkeys."
+   }
+  ],
+  "link": {
+   "label": "Iwokrama",
+   "url": "https://iwokrama.org"
+  },
+  "mapQuery": "Iwokrama Canopy Walkway, Guyana"
+ },
+ {
+  "id": "shell-beach",
+  "name": "Shell Beach",
+  "area": "Coast",
+  "icon": "turtle",
+  "summary": "About 120 km of protected coast where four kinds of sea turtle nest.",
+  "howTo": "Barima-Waini (Region 1) · tour recommended",
+  "sections": [
+   {
+    "title": "About",
+    "body": "Leatherback, green, hawksbill and olive ridley turtles nest here. The protected area also has long stretches of mangroves and more than 200 kinds of birds."
+   },
+   {
+    "title": "Best time to go",
+    "body": "Nesting season runs roughly from March to August."
+   },
+   {
+    "title": "Getting there",
+    "body": "It is remote, so visits are usually arranged through a tour operator, by plane and boat."
+   }
+  ],
+  "link": {
+   "label": "Protected Areas Trust",
+   "url": "https://protectedareastrust.org.gy/area/shell-beach/"
+  },
+  "mapQuery": "Shell Beach Protected Area, Guyana"
+ }
+]

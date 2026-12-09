@@ -1,0 +1,83 @@
+[
+ {
+  "id": "bottle",
+  "name": "Bottle Restaurant, Cara Lodge",
+  "cuisine": "International",
+  "category": "Dinner out",
+  "area": "Central Georgetown",
+  "summary": "Fine dining in a restored 1840s heritage house.",
+  "mapQuery": "Cara Lodge, Georgetown, Guyana"
+ },
+ {
+  "id": "terra-mare",
+  "name": "Terra Mare, Guyana Marriott",
+  "cuisine": "International",
+  "category": "Dinner out",
+  "area": "Kingston",
+  "summary": "Next to the Kingston Seawall, near the Umana Yana.",
+  "mapQuery": "Guyana Marriott Hotel Georgetown"
+ },
+ {
+  "id": "maharaja",
+  "name": "Maharaja Palace",
+  "cuisine": "Indian",
+  "category": "Dinner out",
+  "area": "Georgetown",
+  "summary": "Indian and Asian fusion dishes.",
+  "mapQuery": "Maharaja Palace Restaurant, Georgetown, Guyana"
+ },
+ {
+  "id": "realm",
+  "name": "Realm Steak House & Sky Bar",
+  "cuisine": "Steakhouse",
+  "category": "Dinner out",
+  "area": "Georgetown",
+  "summary": "Steaks, with a sky bar for drinks.",
+  "mapQuery": "Realm Steak House, Georgetown, Guyana"
+ },
+ {
+  "id": "texas-de-brazil",
+  "name": "Texas de Brazil",
+  "cuisine": "Brazilian",
+  "category": "Dinner out",
+  "area": "MovieTowne",
+  "summary": "Brazilian churrasco: grilled meats carved at your table.",
+  "mapQuery": "Texas de Brazil, MovieTowne, Guyana"
+ },
+ {
+  "id": "champoreau",
+  "name": "Champoreau",
+  "cuisine": "French-American",
+  "category": "Dinner out",
+  "area": "Georgetown",
+  "summary": "Bistro and wine bar.",
+  "mapQuery": "Champoreau, Georgetown, Guyana"
+ },
+ {
+  "id": "bistro-cafe",
+  "name": "Bistro Café & Bar",
+  "cuisine": "International",
+  "category": "Casual",
+  "area": "Georgetown",
+  "summary": "Popular for lunch and brunch.",
+  "mapQuery": "Bistro Cafe and Bar, Georgetown, Guyana"
+ },
+ {
+  "id": "hard-rock",
+  "name": "Hard Rock Cafe Guyana",
+  "cuisine": "American",
+  "category": "Casual",
+  "area": "Georgetown",
+  "summary": "Burgers and music, popular with visitors.",
+  "mapQuery": "Hard Rock Cafe Guyana"
+ },
+ {
+  "id": "palm-court",
+  "name": "Palm Court",
+  "cuisine": "Bar & food",
+  "category": "Drinks",
+  "area": "Main Street",
+  "summary": "Popular bar and restaurant on Main Street.",
+  "mapQuery": "Palm Court, Main Street, Georgetown, Guyana"
+ }
+]
