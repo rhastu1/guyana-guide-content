@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "updated": "2026-12-12T09:10:21Z",
+ "refreshMinutes": 10,
+ "source": "CricketData.org",
+ "matches": [
+  {
+   "id": "453fdbb7-c39f-4ea7-b6fd-bff8dbd57f2c",
+   "name": "West Indies Women vs Pakistan Women, 3rd T20I, Pakistan Women tour of West Indies, 2026",
+   "series": "Pakistan Women tour of West Indies, 2026",
+   "type": "t20",
+   "venue": "Windsor Park, Roseau, Dominica",
+   "start": "2026-12-12T22:30:00Z",
+   "state": "upcoming",
+   "status": "",
+   "tags": [
+    "wi"
+   ],
+   "teams": [
+    {
+     "name": "West Indies Women",
+     "short": "WIW",
+     "score": "",
+     "overs": ""
+    },
+    {
+     "name": "Pakistan Women",
+     "short": "PAKW",
+     "score": "",
+     "overs": ""
+    }
+   ]
+  },
+  {
+   "id": "8a9c0cc1-27b6-4fec-97ba-aa7f9439546e",
+   "name": "West Indies Women vs Pakistan Women, 1st ODI, Pakistan Women tour of West Indies, 2026",
+   "series": "Pakistan Women tour of West Indies, 2026",
+   "type": "",
+   "venue": "Windsor Park, Roseau, Dominica",
+   "start": "2026-12-15T18:00:00Z",
+   "state": "upcoming",
+   "status": "",
+   "tags": [
+    "wi"
+   ],
+   "teams": [
+    {
+     "name": "West Indies Women",
+     "short": "WIW",
+     "score": "",
+     "overs": ""
+    },
+    {
+     "name": "Pakistan Women",
+     "short": "PAKW",
+     "score": "",
+     "overs": ""
+    }
+   ]
+  },
+  {
+   "id": "100100b6-6b51-476c-bf30-e4e4dfdd4717",
+   "name": "West Indies Women vs Pakistan Women, 2nd ODI, Pakistan Women tour of West Indies, 2026",
+   "series": "Pakistan Women tour of West Indies, 2026",
+   "type": "",
+   "venue": "Windsor Park, Roseau, Dominica",
+   "start": "2026-12-17T18:00:00Z",
+   "state": "upcoming",
+   "status": "",
+   "tags": [
+    "wi"
+   ],
+   "teams": [
+    {
+     "name": "West Indies Women",
+     "short": "WIW",
+     "score": "",
+     "overs": ""
+    },
+    {
+     "name": "Pakistan Women",
+     "short": "PAKW",
+     "score": "",
+     "overs": ""
+    }
+   ]
+  },
+  {
+   "id": "e7871499-496e-456d-95ed-9b9a049563dd",
+   "name": "West Indies Women vs Pakistan Women, 3rd ODI, Pakistan Women tour of West Indies, 2026",
+   "series": "Pakistan Women tour of West Indies, 2026",
+   "type": "",
+   "venue": "Windsor Park, Roseau, Dominica",
+   "start": "2026-12-20T18:00:00Z",
+   "state": "upcoming",
+   "status": "",
+   "tags": [
+    "wi"
+   ],
+   "teams": [
+    {
+     "name": "West Indies Women",
+     "short": "WIW",
+     "score": "",
+     "overs": ""
+    },
+    {
+     "name": "Pakistan Women",
+     "short": "PAKW",
+     "score": "",
+     "overs": ""
+    }
+   ]
+  },
+  {
+   "id": "717fb4ed-7d62-40d5-94da-58271b76c0a9",
+   "name": "West Indies Women vs Pakistan Women, 2nd T20I, Pakistan Women tour of West Indies, 2026",
+   "series": "Pakistan Women tour of West Indies, 2026",
+   "type": "t20",
+   "venue": "Windsor Park, Roseau, Dominica",
+   "start": "2026-12-10T22:30:00Z",
+   "state": "result",
+   "status": "Pakistan Women won by 3 runs",
+   "tags": [
+    "wi"
+   ],
+   "teams": [
+    {
+     "name": "West Indies Women",
+     "short": "WIW",
+     "score": "173",
+     "overs": "20"
+    },
+    {
+     "name": "Pakistan Women",
+     "short": "PAKW",
+     "score": "176/8",
+     "overs": "20"
+    }
+   ]
+  },
+  {
+   "id": "032c2fd6-3526-4ada-add3-ec06d1f76427",
+   "name": "West Indies Women vs Pakistan Women, 1st T20I, Pakistan Women tour of West Indies, 2026",
+   "series": "Pakistan Women tour of West Indies, 2026",
+   "type": "t20",
+   "venue": "Windsor Park, Roseau, Dominica",
+   "start": "2026-12-08T22:30:00Z",
+   "state": "result",
+   "status": "West Indies Women won by 6 wkts",
+   "tags": [
+    "wi"
+   ],
+   "teams": [
+    {
+     "name": "West Indies Women",
+     "short": "WIW",
+     "score": "",
+     "overs": ""
+    },
+    {
+     "name": "Pakistan Women",
+     "short": "PAKW",
+     "score": "",
+     "overs": ""
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "day": "2026-12-12",
+  "calls": 20,
+  "lastFull": "2026-12-12T09:10:21Z"
+ }
+}
