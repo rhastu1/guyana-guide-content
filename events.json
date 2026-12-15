@@ -1,8 +1,8 @@
 [
   { "name": "Mashramani (Republic Day)", "month": 2, "when": "23 February", "description": "Guyana's biggest street festival, with costume bands, floats, steel pan and calypso celebrating the Republic." },
   { "name": "Phagwah (Holi)", "month": 3, "when": "February or March (date varies)", "description": "Hindu spring festival of colours. Expect powder, water and lots of celebration in the streets." },
-  { "name": "Easter and kite flying", "month": 4, "when": "March or April (date varies)", "description": "Easter Monday is kite-flying day. Families fill the seawalls and open spaces." },
-  { "name": "Rupununi Rodeo", "month": 4, "when": "Easter weekend, Lethem", "description": "Cowboys, bull riding and savannah culture in the Rupununi." },
+  { "name": "Easter and kite flying", "month": 3, "when": "March or April (date varies)", "description": "Easter Monday is kite-flying day. Families fill the seawalls and open spaces." },
+  { "name": "Rupununi Rodeo", "month": 3, "when": "Easter weekend, Lethem", "description": "Cowboys, bull riding and savannah culture in the Rupununi." },
   { "name": "Arrival Day", "month": 5, "when": "5 May", "description": "Marks the arrival of East Indian indentured labourers in 1838 and celebrates all who came to Guyana." },
   { "name": "Independence Day", "month": 5, "when": "26 May", "description": "Guyana's independence from Britain in 1966, with flag raisings and celebrations." },
   { "name": "CARICOM Day", "month": 7, "when": "First Monday in July", "description": "Celebrates the Caribbean Community, which is headquartered in Georgetown." },

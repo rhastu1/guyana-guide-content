@@ -136,15 +136,15 @@
     "category": "Paperwork",
     "icon": "passport",
     "title": "Getting a new Guyana passport from New York",
-    "summary": "Guyana passports last five years and can't be renewed. You apply for a new one by appointment.",
-    "lastChecked": "30 Nov 2026",
+    "summary": "Guyana passports last five or ten years and can't be renewed. You apply for a new one by appointment.",
+    "lastChecked": "15 Dec 2026",
     "sections": [
       {
         "heading": "Key facts",
         "bullets": [
-          "Passports are valid for 5 years and are not renewed. When yours is expired or has less than 6 months left, you apply for a new one.",
+          "Passports are valid for 5 or 10 years and are not renewed. When yours is expired or has less than 6 months left, you apply for a new one.",
           "Mail-in applications are no longer accepted. You must book an appointment.",
-          "Fee at the New York Consulate: US$100 (cash in person, debit/credit card, or money order payable to 'Consulate General of Guyana, New York').",
+          "Fee at the New York Consulate: US$100 for a 5-year passport or US$125 for a 10-year passport (cash in person, debit/credit card, or money order payable to 'Consulate General of Guyana, New York').",
           "Applications are sent to Georgetown. Expect about 2–3 months."
         ],
         "links": [
@@ -164,7 +164,7 @@
           "Your current passport, plus one colour photocopy of the photo (bio-data) page",
           "Completed application form in black ink and BLOCK CAPITALS",
           "Two identical colour photos (see photo rules below)",
-          "The US$100 fee"
+          "The passport fee (US$100 for 5 years, US$125 for 10 years)"
         ]
       },
       {
@@ -186,7 +186,8 @@
           "Original birth, registration or naturalisation certificate",
           "An original notarised affidavit explaining what happened",
           "Valid photo ID and the completed form",
-          "A fire department report if the passport was lost in a fire"
+          "A fire department report if the passport was lost in a fire",
+          "Replacement fee at the New York Consulate: US$175"
         ]
       },
       {
@@ -235,7 +236,7 @@
     "icon": "certificate",
     "title": "Birth, marriage or death certificates from abroad",
     "summary": "Order a copy of a Guyanese birth, marriage or death certificate through the consulate.",
-    "lastChecked": "30 Nov 2026",
+    "lastChecked": "15 Dec 2026",
     "sections": [
       {
         "heading": "Who can apply",
@@ -258,7 +259,7 @@
       },
       {
         "heading": "How long it takes",
-        "body": "Consulates send the application to the GRO in Georgetown. Through the Washington embassy, processing takes about 2–3 months. The GRO also offers online applications."
+        "body": "Consulates send the application to the GRO in Georgetown. Processing takes about 2–3 months through the New York Consulate and about 3 months through the Washington embassy. The GRO also offers online applications."
       },
       {
         "heading": "When it arrives",
@@ -286,7 +287,7 @@
     "icon": "baby",
     "title": "Registering a child born abroad as Guyanese",
     "summary": "If a parent was born in Guyana, a child born overseas can be registered, then get a Guyana passport.",
-    "lastChecked": "30 Nov 2026",
+    "lastChecked": "15 Dec 2026",
     "sections": [
       {
         "heading": "Who qualifies",
@@ -298,9 +299,10 @@
       {
         "heading": "What to bring (New York Consulate)",
         "bullets": [
-          "The original foreign birth certificate of the person being registered (the consulate keeps it)",
+          "The person being registered must come in person. If they are under 18, both parents must come too, or the absent parent must send a notarised authorisation with a copy of their ID or passport photo page",
+          "The original foreign birth certificate of the person being registered (the consulate keeps it), with an official translation if it isn't in English",
           "Proof of birth of the Guyanese parent",
-          "The Guyanese parent's original birth certificate and their ID or passport",
+          "The Guyanese parent's original birth certificate (the consulate keeps it) and their ID or passport",
           "Fee: US$20 (cash, debit/credit card or money order)"
         ],
         "links": [

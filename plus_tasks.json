@@ -3,7 +3,7 @@
     "id": "passport",
     "title": "Get a new Guyana passport",
     "icon": "passport",
-    "intro": "Answer three quick questions and get the exact documents you need. Guyana passports last 5 years and can't be renewed, so you apply for a new one.",
+    "intro": "Answer three quick questions and get the exact documents you need. Guyana passports last 5 or 10 years and can't be renewed, so you apply for a new one.",
     "followUpWeeks": 10,
     "source": "https://guyanaconsulatenewyork.org/?p=474",
     "questions": [
@@ -48,7 +48,7 @@
       { "text": "An original notarised affidavit explaining what happened", "when": { "type": ["lost"] } },
       { "text": "Valid photo ID", "when": { "type": ["lost"] } },
       { "text": "Original and one photocopy of the document showing the change", "note": "For example, marriage certificate, divorce decree or deed poll.", "when": { "changed": ["yes"] } },
-      { "text": "US$100 fee (cash in person, card or money order)", "note": "Money orders payable to \"Consulate General of Guyana, New York\".", "when": { "where": ["ny"] } },
+      { "text": "Passport fee: US$100 (5-year) or US$125 (10-year). Replacing a lost or damaged passport is US$175", "note": "Pay by cash in person, card or money order. Money orders payable to \"Consulate General of Guyana, New York\".", "when": { "where": ["ny"] } },
       { "text": "Check every name matches exactly across the form and your documents" }
     ]
   },
@@ -95,9 +95,10 @@
     "source": "https://guyanaconsulatenewyork.org/certificates",
     "questions": [],
     "items": [
-      { "text": "Original foreign birth certificate of the person being registered", "note": "The consulate keeps it." },
+      { "text": "The person being registered comes in person", "note": "If they are under 18, both parents must come too, or the absent parent must send a notarised authorisation with a copy of their ID or passport photo page." },
+      { "text": "Original foreign birth certificate of the person being registered", "note": "The consulate keeps it. If it isn't in English, bring an official translation." },
       { "text": "Proof the parent was born in Guyana", "note": "That parent must be named on the foreign birth certificate." },
-      { "text": "The Guyanese parent's original birth certificate" },
+      { "text": "The Guyanese parent's original birth certificate", "note": "The consulate keeps it." },
       { "text": "The Guyanese parent's ID or passport" },
       { "text": "US$20 fee (cash, card or money order)" },
       { "text": "After you receive the Certificate of Registration, apply for the Guyana passport" }
