@@ -2,6 +2,8 @@ name: Cricket scores
 
 # Refreshes cricket.json for the app every 10 minutes. The script decides
 # whether a call to CricketData.org is needed, so most runs cost nothing.
+# Also refreshes weather.json (MET Norway) about once an hour; see
+# tools/weather_update.py for how it follows MET Norway's terms.
 on:
   schedule:
     - cron: "*/10 * * * *"
@@ -45,3 +47,32 @@ jobs:
           git -c user.name="cricket-scores" -c user.email="actions@users.noreply.github.com" \
             commit -q -m "Update cricket scores"
           git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cricket-data
+
+      - name: Get the current weather file
+        if: always()
+        continue-on-error: true
+        run: |
+          if git fetch --depth=1 origin weather-data 2>/dev/null; then
+            git show FETCH_HEAD:weather.json > wprev.json || echo '{}' > wprev.json
+          else
+            echo '{}' > wprev.json
+          fi
+
+      - name: Update weather
+        if: always()
+        continue-on-error: true
+        run: python3 tools/weather_update.py wprev.json wout.json
+
+      - name: Publish to the weather-data branch
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -f wout.json ]; then exit 0; fi
+          mkdir wpub && cp wout.json wpub/weather.json && cd wpub
+          git init -q -b weather-data
+          git add weather.json
+          git -c user.name="weather" -c user.email="actions@users.noreply.github.com" \
+            commit -q -m "Update weather"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" weather-data
