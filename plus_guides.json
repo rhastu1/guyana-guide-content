@@ -6,7 +6,7 @@
     "plus": true,
     "title": "Moving back to Guyana for good (re-migrant status)",
     "summary": "Who qualifies as a re-migrant, the documents you need, and how the duty-free concessions on household items and a vehicle work.",
-    "lastChecked": "30 Nov 2026",
+    "lastChecked": "18 Dec 2026",
     "sections": [
       {
         "heading": "Who qualifies",
@@ -18,7 +18,11 @@
       },
       {
         "heading": "What the concessions cover",
-        "body": "Re-migrant status can give you exemptions from duty and VAT on personal and household items and a motor vehicle. The Guyana Revenue Authority (GRA) decides exactly what you get after reviewing your documents and interviewing you. The scheme does not include a house lot; that is a separate re-migrant housing scheme."
+        "body": "Re-migrant status can give you exemptions from duty and VAT on personal and household items and a motor vehicle. The Guyana Revenue Authority (GRA) decides exactly what you get after reviewing your documents and interviewing you. The scheme does not include a house lot; that is a separate re-migrant housing scheme.",
+        "bullets": [
+          "Duty and VAT are waived on the vehicle, but excise tax is still charged at a reduced rate set by engine size. GRA lists 5% for engines up to 1800cc, 10% for 1801–2000cc, 20% for 2001–3000cc and 30% above 3000cc.",
+          "Ask GRA to confirm the rate that applies to your vehicle before you buy or ship it."
+        ]
       },
       {
         "heading": "Documents to gather",
@@ -186,7 +190,7 @@
       },
       {
         "heading": "Running it from abroad",
-        "body": "Some registration steps need you in person at the registry, so plan them for a trip home, or appoint someone you trust with a properly executed power of attorney (see 'Property and inheritance from abroad'). Fees and forms change, so confirm the current ones with the DCRA and GRA before you go."
+        "body": "Some registration steps need you in person at the registry, so plan them for a trip home, or appoint someone you trust with a properly executed power of attorney (see 'Protecting property in Guyana from abroad'). Fees and forms change, so confirm the current ones with the DCRA and GRA before you go."
       }
     ],
     "sources": [

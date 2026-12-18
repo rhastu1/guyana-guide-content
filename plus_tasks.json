@@ -117,7 +117,8 @@
       { "text": "Copy of your birth certificate" },
       { "text": "Copy of your Guyana passport" },
       { "text": "Three recent photographs" },
-      { "text": "Ask the consulate about the fee, processing time and whether fingerprints are needed" }
+      { "text": "US$10 fee by international money order", "note": "Payable to the Commissioner of Police. Through the consulate it can sometimes take three to six months." },
+      { "text": "Ask the consulate whether fingerprints are needed" }
     ]
   }
 ]

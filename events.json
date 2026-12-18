@@ -8,6 +8,6 @@
   { "name": "CARICOM Day", "month": 7, "when": "First Monday in July", "description": "Celebrates the Caribbean Community, which is headquartered in Georgetown." },
   { "name": "Emancipation Day", "month": 8, "when": "1 August", "description": "Remembers the end of slavery, with African heritage festivals, food and drumming." },
   { "name": "Amerindian Heritage Month", "month": 9, "when": "September", "description": "Celebrates Guyana's Indigenous peoples, with a heritage village, crafts and traditional food." },
-  { "name": "Diwali", "month": 11, "when": "October or November (date varies)", "description": "The Hindu festival of lights. Homes glow with diyas, and there's a motorcade of lit floats." },
+  { "name": "Diwali", "month": 10, "when": "October or November (date varies)", "description": "The Hindu festival of lights. Homes glow with diyas, and there's a motorcade of lit floats." },
   { "name": "Christmas season", "month": 12, "when": "December", "description": "Pepperpot, black cake, garlic pork and sorrel, plus plenty of parties as the diaspora comes home." }
 ]
