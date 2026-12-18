@@ -132,6 +132,12 @@ def summarise(data, now):
         if not v["temps"]:
             continue
         sym = v["symbols"][len(v["symbols"]) // 2] if v["symbols"] else None
+        # The icon should agree with the day's rain total, not just midday.
+        wet = sym and any(w in sym for w in ("rain", "sleet", "thunder"))
+        if v["rain"] >= 0.5 and not wet:
+            sym = "lightrainshowers_day" if v["rain"] < 5 else "rainshowers_day"
+        elif v["rain"] < 0.5 and wet:
+            sym = "partlycloudy_day"
         out_days.append({
             "date": d.isoformat(),
             "hi": round(max(v["temps"])),
