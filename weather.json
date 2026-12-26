@@ -1,0 +1,159 @@
+{
+ "updated": "2026-12-26T19:50:21+00:00",
+ "source": "MET Norway",
+ "credit": "Weather data: MET Norway (CC BY 4.0)",
+ "places": [
+  {
+   "id": "georgetown",
+   "name": "Georgetown",
+   "note": "Capital and coast",
+   "now": {
+    "time": "2026-12-26T19:00:00Z",
+    "temp": 27.0,
+    "feels": 30,
+    "humidity": 80,
+    "wind_kmh": 26,
+    "symbol": "lightrainshowers_day",
+    "next6_symbol": "lightrainshowers_night",
+    "next6_rain_mm": 0.7
+   },
+   "days": [
+    {
+     "date": "2026-12-26",
+     "hi": 27,
+     "lo": 26,
+     "rain_mm": 0.7,
+     "symbol": "lightrainshowers_night"
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 29,
+     "lo": 26,
+     "rain_mm": 1.0,
+     "symbol": "lightrainshowers_day"
+    },
+    {
+     "date": "2026-12-28",
+     "hi": 29,
+     "lo": 26,
+     "rain_mm": 1.4,
+     "symbol": "lightrainshowers_day"
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 29,
+     "lo": 26,
+     "rain_mm": 4.8,
+     "symbol": "lightrainshowers_day"
+    }
+   ]
+  },
+  {
+   "id": "kaieteur",
+   "name": "Kaieteur Falls",
+   "note": "Morning flights usually see the falls best",
+   "now": {
+    "time": "2026-12-26T19:00:00Z",
+    "temp": 25.5,
+    "feels": 26,
+    "humidity": 80,
+    "wind_kmh": 13,
+    "symbol": "lightrain",
+    "next6_symbol": "lightrain",
+    "next6_rain_mm": 0.6
+   },
+   "days": [
+    {
+     "date": "2026-12-26",
+     "hi": 26,
+     "lo": 20,
+     "rain_mm": 0.6,
+     "symbol": "lightrain"
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 28,
+     "lo": 20,
+     "rain_mm": 0.2,
+     "symbol": "partlycloudy_day"
+    },
+    {
+     "date": "2026-12-28",
+     "hi": 28,
+     "lo": 22,
+     "rain_mm": 0.3,
+     "symbol": "partlycloudy_day"
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 28,
+     "lo": 21,
+     "rain_mm": 4.3,
+     "symbol": "lightrainshowers_day"
+    }
+   ]
+  },
+  {
+   "id": "lethem",
+   "name": "Lethem",
+   "note": "Rupununi savannah",
+   "now": {
+    "time": "2026-12-26T19:00:00Z",
+    "temp": 34.8,
+    "feels": 38,
+    "humidity": 42,
+    "wind_kmh": 22,
+    "symbol": "partlycloudy_day",
+    "next6_symbol": "partlycloudy_night",
+    "next6_rain_mm": 0.0
+   },
+   "days": [
+    {
+     "date": "2026-12-26",
+     "hi": 35,
+     "lo": 25,
+     "rain_mm": 0.0,
+     "symbol": "partlycloudy_night"
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 35,
+     "lo": 25,
+     "rain_mm": 0.0,
+     "symbol": "partlycloudy_day"
+    },
+    {
+     "date": "2026-12-28",
+     "hi": 36,
+     "lo": 26,
+     "rain_mm": 0.0,
+     "symbol": "partlycloudy_day"
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 36,
+     "lo": 26,
+     "rain_mm": 0.9,
+     "symbol": "lightrainshowers_day"
+    }
+   ]
+  }
+ ],
+ "state": {
+  "last_try": "2026-12-26T19:50:21+00:00",
+  "places": {
+   "georgetown": {
+    "last_modified": "Sat, 26 Dec 2026 19:50:22 GMT",
+    "expires": "2026-12-26T20:22:18+00:00"
+   },
+   "kaieteur": {
+    "last_modified": "Sat, 26 Dec 2026 19:50:23 GMT",
+    "expires": "2026-12-26T20:21:50+00:00"
+   },
+   "lethem": {
+    "last_modified": "Sat, 26 Dec 2026 19:50:23 GMT",
+    "expires": "2026-12-26T20:20:25+00:00"
+   }
+  }
+ }
+}
