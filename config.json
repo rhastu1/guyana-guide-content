@@ -1,3 +1,34 @@
 {
-  "plus_start": "2027-01-04"
+  "plus_start": "2027-01-04",
+  "home_links": [
+    {
+      "id": "flights-hotels",
+      "title": "Flights & hotels",
+      "subtitle": "Compare fares and places to stay",
+      "icon": "flight",
+      "color": "blue",
+      "options": [
+        {
+          "label": "Search flights to Georgetown",
+          "url": "https://aviasales.tpx.li/HH76sC6z",
+          "icon": "flight"
+        },
+        {
+          "label": "Guyana Marriott Georgetown",
+          "url": "https://www.marriott.com/en-us/hotels/geomc-guyana-marriott-hotel-georgetown/overview/",
+          "icon": "hotel"
+        },
+        {
+          "label": "Cara Lodge, Georgetown",
+          "url": "https://www.caralodge.com/",
+          "icon": "hotel"
+        },
+        {
+          "label": "Atta Rainforest Lodge",
+          "url": "https://www.iwokramacanopywalkway.com/bookings",
+          "icon": "hotel"
+        }
+      ]
+    }
+  ]
 }
