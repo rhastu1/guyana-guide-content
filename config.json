@@ -14,18 +14,8 @@
           "icon": "flight"
         },
         {
-          "label": "Guyana Marriott Georgetown",
-          "url": "https://www.marriott.com/en-us/hotels/geomc-guyana-marriott-hotel-georgetown/overview/",
-          "icon": "hotel"
-        },
-        {
-          "label": "Cara Lodge, Georgetown",
-          "url": "https://www.caralodge.com/",
-          "icon": "hotel"
-        },
-        {
-          "label": "Atta Rainforest Lodge",
-          "url": "https://www.iwokramacanopywalkway.com/bookings",
+          "label": "Hotels & lodging",
+          "url": "https://rhastu1.github.io/guyana-guide-content/hotels.html",
           "icon": "hotel"
         }
       ]
