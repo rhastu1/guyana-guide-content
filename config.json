@@ -3,7 +3,7 @@
   "home_links": [
     {
       "id": "flights-hotels",
-      "title": "Flights & hotels",
+      "title": "Flights & Hotels",
       "subtitle": "Compare fares and places to stay",
       "icon": "flight",
       "color": "blue",
@@ -14,7 +14,7 @@
           "icon": "flight"
         },
         {
-          "label": "Hotels & lodging",
+          "label": "Hotels & Lodging",
           "url": "https://rhastu1.github.io/guyana-guide-content/hotels.html",
           "icon": "hotel"
         }
