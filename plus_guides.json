@@ -211,5 +211,244 @@
         "url": "https://eservices.gra.gov.gy/"
       }
     ]
+  },
+  {
+    "id": "plus-child-citizenship",
+    "category": "In-depth",
+    "icon": "baby",
+    "plus": true,
+    "title": "Guyanese citizenship for children born abroad",
+    "summary": "Register a child born overseas as a Guyanese citizen through a consulate or embassy, so they can get a Guyana passport.",
+    "lastChecked": "29 Dec 2026",
+    "sections": [
+      {
+        "heading": "Who can be registered",
+        "bullets": [
+          "The child (or adult) being registered was born outside Guyana on or after May 26, 1966.",
+          "At least one parent named on the foreign birth certificate is Guyanese by birth.",
+          "Born before May 26, 1966? Consulates can't handle it. You apply to the Ministry of Home Affairs in Georgetown, and interviews in Guyana are required."
+        ]
+      },
+      {
+        "heading": "What registration gives you",
+        "body": "You receive a Certificate of Registration of Birth, the Guyanese record of the overseas birth. Once you have it, the child can apply for a Guyana passport. Anyone who was issued a Guyana passport without completing registration must register before a new passport is issued."
+      },
+      {
+        "heading": "Documents to gather",
+        "bullets": [
+          "The child's original foreign birth certificate (it is kept and not returned, so order an extra copy first).",
+          "The Guyanese parent's birth certificate, plus their ID or passport.",
+          "If the parent's name has changed, proof such as a marriage certificate or deed poll.",
+          "An official English translation if the birth certificate isn't in English.",
+          "ID of the person making the application.",
+          "For children under 18: both parents present, or a notarized consent letter from the absent parent with a copy of their ID."
+        ]
+      },
+      {
+        "heading": "How and where to apply",
+        "bullets": [
+          "Apply through the Guyana consulate, embassy or high commission that serves where you live. Most require an appointment, and the child may need to attend.",
+          "Requirements, fees and processing times differ by office. For example, New York quotes about a month and London 12 to 16 weeks.",
+          "When the certificate arrives, check every name and date. Return it straight away if anything is wrong.",
+          "If you're in Guyana, the General Register Office in Georgetown also handles overseas registrations."
+        ]
+      },
+      {
+        "heading": "Tips",
+        "bullets": [
+          "Use exactly the same spelling of names on every form. Mismatches are the most common cause of delays.",
+          "Register children while they're young. It's simpler while both parents are easy to reach.",
+          "Keep copies of everything you submit."
+        ]
+      },
+      {
+        "heading": "Before you act",
+        "body": "This guide explains the basics so you know what to expect and what to ask. It isn't legal advice, and every situation is different. Check the official sources below, and get qualified help before you sign anything or hand over documents or money."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Consulate General of Guyana, New York: overseas birth registration",
+        "url": "https://guyanaconsulatenewyork.org/certificates/"
+      },
+      {
+        "title": "Guyana High Commission London: registration as a citizen",
+        "url": "https://londonhc.mission.gov.gy/documents/registration-citizen-guyana"
+      },
+      {
+        "title": "General Register Office: overseas registration",
+        "url": "https://gro.moha.gov.gy/overseas-registration/"
+      }
+    ]
+  },
+  {
+    "id": "plus-buying-land",
+    "category": "In-depth",
+    "icon": "shield",
+    "plus": true,
+    "title": "Buying land or a house in Guyana from abroad",
+    "summary": "Check who really owns a property, avoid common scams, and understand the steps and costs before you pay.",
+    "lastChecked": "29 Dec 2026",
+    "sections": [
+      {
+        "heading": "Two kinds of title",
+        "bullets": [
+          "Transport: the older system. Originals are kept at the Deeds Registry.",
+          "Certificate of Title: issued by the Land Registry.",
+          "Both prove ownership, but checks and transfers go through different offices, so ask early which one the property has."
+        ]
+      },
+      {
+        "heading": "Step 1: Check who owns it, before you pay anything",
+        "bullets": [
+          "For a Certificate of Title, an official title search at the Land Registry reports the owner and anything registered against the land, such as a mortgage. It costs a small cash fee and usually takes about a day.",
+          "For a Transport, the search is done at the Deeds Registry.",
+          "Have an attorney in Guyana do or review the search. Don't rely on a photo of a title someone sends you."
+        ]
+      },
+      {
+        "heading": "Step 2: Hire your own attorney",
+        "bullets": [
+          "Choose a Guyanese attorney who works for you, not one supplied by the seller.",
+          "They check the title, prepare the agreement of sale and handle the transfer.",
+          "Ask for a written estimate of all fees and duties at the start."
+        ]
+      },
+      {
+        "heading": "Step 3: The transfer",
+        "bullets": [
+          "A transfer by Transport is advertised before it is passed, which gives anyone with a claim the chance to object.",
+          "The Guyana Revenue Authority must issue a Certificate of Compliance before property changes hands.",
+          "Deeds Registry charges on a Transport include a duty of 2% and a general fee of 0.5% of the property's value, paid in cash or by manager's cheque.",
+          "If you can't be in Guyana, your attorney or someone you trust can act for you under a power of attorney (see our Protecting property guide)."
+        ]
+      },
+      {
+        "heading": "Avoid common scams",
+        "bullets": [
+          "Never send money to a person's private account or by informal transfer. Pay through your attorney with a paper trail.",
+          "Be wary of land advertised on social media at a low price or with pressure to pay a deposit fast.",
+          "Watch for one property sold to several buyers, or sold by someone who isn't the owner. The title search catches this.",
+          "Visit, or send someone you fully trust, to walk the boundaries and check nobody else is living or building there."
+        ]
+      },
+      {
+        "heading": "After you buy",
+        "bullets": [
+          "Keep copies of your title, receipts and survey plan safe outside Guyana.",
+          "Keep property tax (rates) paid.",
+          "Check the Official Gazette from time to time for any advertised transfer of your property."
+        ]
+      },
+      {
+        "heading": "Before you act",
+        "body": "This guide explains the basics so you know what to expect and what to ask. It isn't legal advice, and every situation is different. Check the official sources below, and get qualified help before you sign anything or hand over documents or money."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Land Registry: official title search",
+        "url": "https://landregistry.gov.gy/services/official-title-search/"
+      },
+      {
+        "title": "Land Registry: Transport vs Certificate of Title",
+        "url": "https://landregistry.gov.gy/faq-items/what-is-the-difference-between-a-transport-and-certificate-of-title/"
+      },
+      {
+        "title": "Deeds and Commercial Registries Authority: Transport",
+        "url": "https://dcraguyana.org/transport/"
+      },
+      {
+        "title": "GRA: Certificate of Compliance for land and property",
+        "url": "https://gra.gov.gy/?p=4028"
+      },
+      {
+        "title": "Official Gazette of Guyana",
+        "url": "https://officialgazette.gov.gy/"
+      }
+    ]
+  },
+  {
+    "id": "plus-inheritance",
+    "category": "In-depth",
+    "icon": "certificate",
+    "plus": true,
+    "title": "Inheriting family property in Guyana",
+    "summary": "Who inherits when there's no will, how probate works, what changes when you live abroad, and how land passes to the heirs.",
+    "lastChecked": "29 Dec 2026",
+    "sections": [
+      {
+        "heading": "If there's a will",
+        "body": "The executor named in the will applies to the High Court for probate. Probate gives the executor legal power to collect the assets and pass them to the people named in the will. An executor who doesn't want to act, or can't, can ask the Public Trustee to administer the estate instead."
+      },
+      {
+        "heading": "If there's no will: who inherits",
+        "bullets": [
+          "Spouse and children: the spouse gets one third, and the children share two thirds equally.",
+          "Children but no spouse: the children share everything equally.",
+          "Spouse but no children: the spouse gets everything.",
+          "No spouse or children: the parents share it; if there are none, the brothers and sisters do.",
+          "A qualifying common-law spouse can count as a spouse, and children born outside marriage inherit equally."
+        ]
+      },
+      {
+        "heading": "The main steps",
+        "bullets": [
+          "First, a list of everything the person owned and owed is filed with the Guyana Revenue Authority. If they died outside Guyana, this is due within six months.",
+          "GRA issues a certificate once any process fee is paid (estate duty itself was abolished).",
+          "Then the executor, or a family member if there's no will, applies to the High Court for probate or letters of administration.",
+          "After the grant, notices in the Official Gazette and a newspaper give creditors three months to claim. Debts are paid first, then the heirs receive their shares."
+        ]
+      },
+      {
+        "heading": "Passing land to the heirs",
+        "bullets": [
+          "Land can't be transferred until probate or letters of administration are granted.",
+          "Land with a Certificate of Title moves to the heirs at the Land Registry, using the court grant and the original certificate.",
+          "Land held by Transport is passed by the executor or administrator through the Deeds Registry."
+        ]
+      },
+      {
+        "heading": "If you live abroad",
+        "bullets": [
+          "An executor who lives outside Guyana generally has to provide security and appoint an attorney in Guyana before probate is granted.",
+          "A grant from a Commonwealth court, such as Canada or the UK, can be sealed (recognised) by the High Court of Guyana. A US grant can't, so a separate Guyana grant is needed.",
+          "You can appoint someone in Guyana by power of attorney to apply and act for you."
+        ]
+      },
+      {
+        "heading": "Small estates and free help",
+        "bullets": [
+          "Where the estate is worth G$750,000 or less, a court grant may not be needed, and the Public Trustee can handle it.",
+          "The Office of the Public Trustee offers a free first consultation. With no will, all the heirs must agree on one person to apply."
+        ]
+      },
+      {
+        "heading": "Before you act",
+        "body": "This guide explains the basics so you know what to expect and what to ask. It isn't legal advice, and every situation is different. Check the official sources below, and get qualified help before you sign anything or hand over documents or money."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Public Trustee: estates without a will",
+        "url": "https://publictrustee.mola.gov.gy/estate-admin/intestate"
+      },
+      {
+        "title": "Public Trustee: estates with a will",
+        "url": "https://publictrustee.mola.gov.gy/estate-admin/testate"
+      },
+      {
+        "title": "Legal Aid Clinic: getting probate or letters of administration",
+        "url": "https://www.legalaid.org.gy/files/gawl/014_lawandyou_law.pdf"
+      },
+      {
+        "title": "Land Registry: transfer by vesting",
+        "url": "https://landregistry.gov.gy/services/transfer-by-vesting/"
+      },
+      {
+        "title": "GRA: estate process fees",
+        "url": "https://gra.gov.gy/tax-services/estate/"
+      }
+    ]
   }
 ]
