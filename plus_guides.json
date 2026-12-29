@@ -77,142 +77,6 @@
     ]
   },
   {
-    "id": "plus-property",
-    "category": "In-depth",
-    "icon": "certificate",
-    "plus": true,
-    "title": "Protecting property in Guyana from abroad",
-    "summary": "Keep an eye on land you own, give a power of attorney safely, and understand the basic terms if a relative leaves property in Guyana.",
-    "lastChecked": "30 Nov 2026",
-    "sections": [
-      {
-        "heading": "Keep an eye on land you own",
-        "bullets": [
-          "Before a transport (land title) can be transferred to a new owner, the sale must be advertised in the Official Gazette, which gives people a chance to object.",
-          "The Official Gazette is published online, so you can check it from anywhere for your name or property.",
-          "Keep copies of your transport or title, tax receipts and survey plans somewhere safe outside Guyana."
-        ]
-      },
-      {
-        "heading": "Giving a power of attorney (POA) safely",
-        "body": "A power of attorney lets someone in Guyana act for you, for example to manage or sell property. The rules were tightened to fight fraud.",
-        "bullets": [
-          "Both you and the person you appoint must sign in person before a notary or magistrate. If you're abroad, you sign before a notary in the country where you live.",
-          "Certified copies of both people's photo ID are attached, plus a witness statement when you sign outside Guyana.",
-          "Guyana's embassies and consulates can notarise powers of attorney.",
-          "Only give a POA to someone you fully trust, and keep it limited to the specific property and task."
-        ]
-      },
-      {
-        "heading": "Selling or transferring property",
-        "body": "Before property can change hands by sale, transfer, lease or gift, the Guyana Revenue Authority must issue a Certificate of Compliance. GRA's page (linked below) lists the documents it needs."
-      },
-      {
-        "heading": "If a relative leaves property: the basic terms",
-        "bullets": [
-          "Probate: if there's a will, the executor named in it applies to the High Court for permission to handle the estate.",
-          "Letters of administration: if there's no will, a family member or beneficiary applies to the High Court instead.",
-          "Until one of these is granted, the property can't be transferred to the heirs.",
-          "The government offers an estate administration service that can help families through the process."
-        ]
-      },
-      {
-        "heading": "Before you act",
-        "body": "This guide explains the basics so you know what to look for and what to ask. It isn't legal advice, and every situation is different. Check the official sources below, and get qualified help before you sign anything or hand over documents or money."
-      }
-    ],
-    "sources": [
-      {
-        "title": "GRA: Certificate of Compliance for land and property",
-        "url": "https://gra.gov.gy/?p=4028"
-      },
-      {
-        "title": "Laws of Guyana: Powers of Attorney Act (Cap. 5:08)",
-        "url": "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785167153.pdf"
-      },
-      {
-        "title": "Embassy of Guyana: notarial services",
-        "url": "https://guyanaembassydc.org/?p=7011"
-      },
-      {
-        "title": "Official Gazette of Guyana",
-        "url": "https://officialgazette.gov.gy/"
-      },
-      {
-        "title": "DPI: government estate administration services",
-        "url": "https://dpi.gov.gy/no-will-no-worries-govt-providing-estate-administration-services-at-affordable-cost"
-      }
-    ]
-  },
-  {
-    "id": "plus-business",
-    "category": "In-depth",
-    "icon": "money",
-    "plus": true,
-    "title": "Starting a small business in Guyana",
-    "summary": "Register a business name, get a TIN, and know which registrations apply, whether you run it from abroad or move home.",
-    "lastChecked": "30 Nov 2026",
-    "sections": [
-      {
-        "heading": "Choose your structure",
-        "bullets": [
-          "Sole trader or partnership: the simplest and cheapest. You register a business name, but there is no legal separation between you and the business.",
-          "Incorporated company: gives limited liability but costs more to set up and has more yearly filing requirements.",
-          "If you trade under a name that isn't simply your own name, you must register that business name."
-        ]
-      },
-      {
-        "heading": "Step 1: Register the business name (DCRA)",
-        "bullets": [
-          "Business names are registered with the Deeds and Commercial Registries Authority (DCRA).",
-          "Search for and reserve the name first so it doesn't clash with an existing business.",
-          "Fill in the Business Name Registration form and submit it at the Commercial Registry with a copy of your national ID or passport, and pay the fee.",
-          "You must be 18 or older."
-        ]
-      },
-      {
-        "heading": "Step 2: Get a TIN (Guyana Revenue Authority)",
-        "bullets": [
-          "Sole traders can use their individual TIN to register the business. If you don't have one yet, apply with your ID, proof of address and your business registration certificate.",
-          "Companies registered with the Company Registry must register for their own TIN.",
-          "Partnerships generally only need a TIN if they register for VAT.",
-          "Anyone doing business with government agencies or public corporations must have a TIN.",
-          "GRA eServices lets you register online and manage your taxes; you upload a scan of your ID."
-        ]
-      },
-      {
-        "heading": "Step 3: Other registrations to check",
-        "bullets": [
-          "National Insurance (NIS): check whether you need to register yourself and any employees.",
-          "Some businesses also need a trade licence or permit. Check with the local authority for your area.",
-          "Supplying the oil and gas sector? You'll need Local Content certification, which now has an online portal."
-        ]
-      },
-      {
-        "heading": "Running it from abroad",
-        "body": "Some registration steps need you in person at the registry, so plan them for a trip home, or appoint someone you trust with a properly executed power of attorney (see 'Protecting property in Guyana from abroad'). Fees and forms change, so confirm the current ones with the DCRA and GRA before you go."
-      }
-    ],
-    "sources": [
-      {
-        "title": "Deeds and Commercial Registries Authority",
-        "url": "https://dcra.gov.gy/"
-      },
-      {
-        "title": "GRA: Individual and business TIN (2024)",
-        "url": "https://gra.gov.gy/storage/2024/10/Individual-Business-TIN_Revised-2024.pdf"
-      },
-      {
-        "title": "GRA: TIN for sole traders and partnerships",
-        "url": "https://www.gra.gov.gy/?p=5157"
-      },
-      {
-        "title": "GRA eServices",
-        "url": "https://eservices.gra.gov.gy/"
-      }
-    ]
-  },
-  {
     "id": "plus-child-citizenship",
     "category": "In-depth",
     "icon": "baby",
@@ -320,7 +184,7 @@
           "A transfer by Transport is advertised before it is passed, which gives anyone with a claim the chance to object.",
           "The Guyana Revenue Authority must issue a Certificate of Compliance before property changes hands.",
           "Deeds Registry charges on a Transport include a duty of 2% and a general fee of 0.5% of the property's value, paid in cash or by manager's cheque.",
-          "If you can't be in Guyana, your attorney or someone you trust can act for you under a power of attorney (see our Protecting property guide)."
+          "If you can't be in Guyana, someone you fully trust can act for you under a power of attorney. You both sign in person before a notary or magistrate (abroad, a notary where you live, or a Guyana embassy or consulate). Keep it limited to this property and this task."
         ]
       },
       {
@@ -365,6 +229,10 @@
       {
         "title": "Official Gazette of Guyana",
         "url": "https://officialgazette.gov.gy/"
+      },
+      {
+        "title": "Embassy of Guyana: notarial services",
+        "url": "https://guyanaembassydc.org/?p=7011"
       }
     ]
   },
